@@ -1,9 +1,12 @@
-ERC report (2026-12-30T14:10:16, Encoding UTF8)
+ERC report (2026-12-30T16:50:40, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
+[lib_symbol_mismatch]: Symbol 'UC3845_DIP8' doesn't match copy in library 'Regulator_Controller'
+    ; warning
+    @(132.08 mm, 228.60 mm): Symbol U1 [UC3845_DIP8]
 
- ** ERC messages: 0  Errors 0  Warnings 0
+ ** ERC messages: 1  Errors 0  Warnings 1
 
  ** Ignored checks:
     - Global label only appears once in the schematic

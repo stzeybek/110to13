@@ -1,0 +1,836 @@
+** Drc report for forward_110v_13v8_16a.kicad_pcb **
+** Created on 2026-12-30T17:03:13 **
+** Report includes: Errors, Warnings **
+
+** Found 229 DRC violations **
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(135.8000 mm, 104.5400 mm): Track [Net-(R16-Pad2)] on B.Cu, length 8.6001 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(136.5000 mm, 102.0000 mm): Track [/TL431_K] on B.Cu, length 0.7000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(136.5000 mm, 105.5000 mm): Track [Net-(R16-Pad2)] on B.Cu, length 0.7071 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(136.0000 mm, 105.0000 mm): Track [Net-(R16-Pad2)] on B.Cu, length 0.5016 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(124.5000 mm, 130.0000 mm): Track [/GND_PRI] on B.Cu, length 5.6569 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(128.5000 mm, 126.0000 mm): Track [/GND_PRI] on B.Cu, length 17.0000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(128.5000 mm, 109.0000 mm): Track [/GND_PRI] on B.Cu, length 3.5355 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(127.5000 mm, 102.0000 mm): Track [/GND_PRI] on B.Cu, length 0.6800 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(126.5000 mm, 130.0000 mm): Track [/+15V_FLOAT] on F.Cu, length 2.1213 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(128.0000 mm, 131.5000 mm): Track [/+15V_FLOAT] on B.Cu, length 8.0000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(128.0000 mm, 139.5000 mm): Track [/+15V_FLOAT] on B.Cu, length 0.7071 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(128.5000 mm, 140.0000 mm): Track [/+15V_FLOAT] on B.Cu, length 4.0000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(128.5000 mm, 144.0000 mm): Track [/+15V_FLOAT] on B.Cu, length 0.7071 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(128.0000 mm, 144.5000 mm): Track [/+15V_FLOAT] on B.Cu, length 1.0000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(122.5000 mm, 110.5000 mm): Track [/COMP] on F.Cu, length 7.7782 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(128.0000 mm, 105.0000 mm): Track [/COMP] on F.Cu, length 0.5000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(128.5000 mm, 105.0000 mm): Track [/COMP] on B.Cu, length 0.5604 mm
+[items_not_allowed]: Items not allowed (keepout area 'ISOLATION_KEEPOUT_8MM')
+    Rule: keepout area 'ISOLATION_KEEPOUT_8MM'; error
+    @(128.0000 mm, 131.5000 mm): Via [/+15V_FLOAT] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area 'ISOLATION_KEEPOUT_8MM')
+    Rule: keepout area 'ISOLATION_KEEPOUT_8MM'; error
+    @(128.5000 mm, 105.0000 mm): Via [/COMP] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets /GND_SEC and /+13V8_OUT)
+    Local override; error
+    @(188.5000 mm, 102.0000 mm): Track [/GND_SEC] on B.Cu, length 5.6569 mm
+    @(187.5000 mm, 107.0000 mm): Track [/+13V8_OUT] on B.Cu, length 0.7071 mm
+[clearance]: Clearance violation (netclass 'Sec_16A' clearance 0.4500 mm; actual 0.4000 mm)
+    Rule: netclass 'Sec_16A'; error
+    @(184.5000 mm, 102.0000 mm): Track [/GND_SEC] on B.Cu, length 4.0000 mm
+    @(188.0000 mm, 106.5000 mm): Track [/+13V8_OUT] on B.Cu, length 0.5000 mm
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.4178 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(45.5000 mm, 78.0000 mm): Track [/+VIN_BUS] on B.Cu, length 0.5000 mm
+    @(48.0000 mm, 78.5000 mm): Track [/VREF] on B.Cu, length 1.4142 mm
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.6000 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(23.5000 mm, 83.0000 mm): Via [/+VIN_BUS] on F.Cu - B.Cu
+    @(37.0000 mm, 86.0000 mm): Track [/GND_PRI] on B.Cu, length 16.5000 mm
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.6000 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(109.0000 mm, 52.5000 mm): Track [/PRI_HI] on B.Cu, length 24.0000 mm
+    @(88.0000 mm, 49.5000 mm): Via [Net-(Q2-G)] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.5843 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(118.0800 mm, 144.0000 mm): PTH pad 3 [/+15V_FLOAT] of U6
+    @(116.5000 mm, 142.0000 mm): Track [/PRI_HI] on B.Cu, length 1.0000 mm
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.5843 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(117.5000 mm, 142.0000 mm): Track [/PRI_HI] on B.Cu, length 2.8284 mm
+    @(118.0800 mm, 144.0000 mm): PTH pad 3 [/+15V_FLOAT] of U6
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.5935 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(124.0000 mm, 142.0000 mm): PTH pad 1 [/+15V_FLOAT] of C29
+    @(125.0000 mm, 140.0000 mm): Track [/PRI_HI] on B.Cu, length 0.7071 mm
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3012 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(125.5000 mm, 140.5000 mm): Track [/PRI_HI] on B.Cu, length 0.5000 mm
+    @(124.0000 mm, 142.0000 mm): PTH pad 1 [/+15V_FLOAT] of C29
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3012 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(125.5000 mm, 141.0000 mm): Track [/PRI_HI] on B.Cu, length 0.7071 mm
+    @(124.0000 mm, 142.0000 mm): PTH pad 1 [/+15V_FLOAT] of C29
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.5000 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(112.0000 mm, 141.0000 mm): Track [/PRI_HI] on B.Cu, length 1.4142 mm
+    @(113.0000 mm, 144.0000 mm): PTH pad 1 [/V_RAW_FLT] of U6
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.5475 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(115.0000 mm, 142.5000 mm): Track [/PRI_HI] on B.Cu, length 0.5000 mm
+    @(113.0000 mm, 144.0000 mm): PTH pad 1 [/V_RAW_FLT] of U6
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.5000 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(113.0000 mm, 142.0000 mm): Track [/PRI_HI] on B.Cu, length 1.5000 mm
+    @(113.0000 mm, 144.0000 mm): PTH pad 1 [/V_RAW_FLT] of U6
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.5942 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(114.5000 mm, 142.0000 mm): Track [/PRI_HI] on B.Cu, length 0.7071 mm
+    @(113.0000 mm, 144.0000 mm): PTH pad 1 [/V_RAW_FLT] of U6
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.5475 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(115.0000 mm, 143.0000 mm): Track [/PRI_HI] on B.Cu, length 0.7071 mm
+    @(113.0000 mm, 144.0000 mm): PTH pad 1 [/V_RAW_FLT] of U6
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.2000 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(99.5000 mm, 96.5000 mm): Track [/+15V_PRI] on B.Cu, length 4.5000 mm
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.5500 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(48.0000 mm, 76.5000 mm): Track [/VREF] on B.Cu, length 2.0000 mm
+    @(46.0000 mm, 78.0000 mm): PTH pad 1 [/+VIN_BUS] of C4
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3528 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(46.0000 mm, 78.0000 mm): PTH pad 1 [/+VIN_BUS] of C4
+    @(47.0000 mm, 79.5000 mm): Track [/VREF] on B.Cu, length 0.5000 mm
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3178 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(48.0000 mm, 78.5000 mm): Track [/VREF] on B.Cu, length 1.4142 mm
+    @(46.0000 mm, 78.0000 mm): PTH pad 1 [/+VIN_BUS] of C4
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(40.0000 mm, 97.0000 mm): PTH pad 1 [Net-(D6-A)] of C15
+    @(41.5000 mm, 96.5000 mm): Track [/GND_PRI] on B.Cu, length 1.0000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(40.0000 mm, 97.0000 mm): PTH pad 1 [Net-(D6-A)] of C15
+    @(42.0000 mm, 97.0000 mm): Track [/GND_PRI] on B.Cu, length 0.7071 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.1804 mm)
+    Rule: netclass 'Default'; error
+    @(108.0000 mm, 91.5000 mm): Track [/PWM_OUT] on B.Cu, length 1.4142 mm
+    @(109.6200 mm, 91.6200 mm): PTH pad 11 [Net-(J3-Pin_2)] of U2
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.2302 mm)
+    Rule: netclass 'Default'; error
+    @(109.0000 mm, 90.5000 mm): Track [/PWM_OUT] on B.Cu, length 0.5000 mm
+    @(109.6200 mm, 91.6200 mm): PTH pad 11 [Net-(J3-Pin_2)] of U2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(61.5000 mm, 57.5000 mm): Track [Net-(Q1-G)] on B.Cu, length 1.0000 mm
+    @(62.4600 mm, 58.6600 mm): NPTH pad of D2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(61.0000 mm, 59.0000 mm): Track [Net-(Q1-G)] on B.Cu, length 1.0000 mm
+    @(62.4600 mm, 58.6600 mm): NPTH pad of D2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(62.0000 mm, 56.0000 mm): Track [Net-(Q1-G)] on B.Cu, length 1.0000 mm
+    @(62.4600 mm, 58.6600 mm): NPTH pad of D2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(62.0000 mm, 57.0000 mm): Track [Net-(Q1-G)] on B.Cu, length 0.7071 mm
+    @(62.4600 mm, 58.6600 mm): NPTH pad of D2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(61.5000 mm, 58.5000 mm): Track [Net-(Q1-G)] on B.Cu, length 0.7071 mm
+    @(62.4600 mm, 58.6600 mm): NPTH pad of D2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(61.0000 mm, 60.0000 mm): Track [Net-(Q1-G)] on B.Cu, length 0.7071 mm
+    @(62.4600 mm, 58.6600 mm): NPTH pad of D2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(88.0000 mm, 55.5000 mm): Track [Net-(Q2-G)] on B.Cu, length 3.5355 mm
+    @(86.4600 mm, 58.6600 mm): NPTH pad of D3
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(85.5000 mm, 58.0000 mm): Track [Net-(Q2-G)] on B.Cu, length 0.5000 mm
+    @(86.4600 mm, 58.6600 mm): NPTH pad of D3
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(85.5000 mm, 58.5000 mm): Track [Net-(Q2-G)] on B.Cu, length 0.7071 mm
+    @(86.4600 mm, 58.6600 mm): NPTH pad of D3
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(85.0000 mm, 60.0000 mm): Track [Net-(Q2-G)] on B.Cu, length 0.7071 mm
+    @(86.4600 mm, 58.6600 mm): NPTH pad of D3
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(85.0000 mm, 59.0000 mm): Track [Net-(Q2-G)] on B.Cu, length 1.0000 mm
+    @(86.4600 mm, 58.6600 mm): NPTH pad of D3
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.0146 mm)
+    Rule: netclass 'Default'; error
+    @(72.5625 mm, 82.0000 mm): Pad 2 [/GND_PRI] of C14 on B.Cu
+    @(74.5000 mm, 81.0000 mm): Via [/ISENSE_RAW] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.4155 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(47.5000 mm, 75.5000 mm): Via [/VREF] on F.Cu - B.Cu
+    @(46.0000 mm, 78.0000 mm): PTH pad 1 [/+VIN_BUS] of C4
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3568 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(115.5000 mm, 105.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+    @(118.0000 mm, 106.0000 mm): PTH pad 1 [/+15V_AUX_OUT] of J4
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3320 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(102.0000 mm, 91.6200 mm): PTH pad 4 [unconnected-(U2-NC-Pad4)] of U2
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.0447 mm)
+    Rule: netclass 'Default'; error
+    @(24.5000 mm, 133.0000 mm): Via [/V_RAW_PRI] on F.Cu - B.Cu
+    @(26.4500 mm, 132.0000 mm): Pad 1 [Net-(U4-VDD)] of R14 on B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.2272 mm)
+    Rule: netclass 'Default'; error
+    @(70.5000 mm, 93.5000 mm): Via [/PWM_OUT] on F.Cu - B.Cu
+    @(72.6200 mm, 92.5400 mm): PTH pad 7 [/+15V_PRI] of U1
+[clearance]: Clearance violation (netclass 'Sec_16A' clearance 0.4500 mm; actual 0.3750 mm)
+    Rule: netclass 'Sec_16A'; error
+    @(150.5000 mm, 124.0000 mm): Via [/GND_SEC] on F.Cu - B.Cu
+    @(145.5500 mm, 122.0000 mm): Track [/TL431_K] on B.Cu, length 6.9500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.0146 mm)
+    Rule: netclass 'Default'; error
+    @(83.5000 mm, 93.0000 mm): Via [/PWM_OUT] on F.Cu - B.Cu
+    @(81.5625 mm, 92.0000 mm): Pad 2 [/GND_PRI] of C16 on B.Cu
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3320 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(102.0000 mm, 91.6200 mm): PTH pad 4 [unconnected-(U2-NC-Pad4)] of U2
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.2272 mm)
+    Rule: netclass 'Default'; error
+    @(70.5000 mm, 93.5000 mm): Via [/PWM_OUT] on F.Cu - B.Cu
+    @(72.6200 mm, 92.5400 mm): PTH pad 7 [/+15V_PRI] of U1
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3568 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(115.5000 mm, 105.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+    @(118.0000 mm, 106.0000 mm): PTH pad 1 [/+15V_AUX_OUT] of J4
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2800 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(47.5000 mm, 75.5000 mm): Via [/VREF] on F.Cu - B.Cu
+    @(50.0000 mm, 58.0000 mm): Track [/GND_PRI] on B.Cu, length 18.0000 mm
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3320 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(102.0000 mm, 91.6200 mm): PTH pad 4 [unconnected-(U2-NC-Pad4)] of U2
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.3320 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(102.0000 mm, 91.6200 mm): PTH pad 4 [unconnected-(U2-NC-Pad4)] of U2
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.4000 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(118.0000 mm, 84.0000 mm): PTH pad 1 [/+15V_FLOAT] of C20
+    @(120.0000 mm, 84.0000 mm): PTH pad 2 [/PRI_HI] of C20
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.4000 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(124.0000 mm, 142.0000 mm): PTH pad 1 [/+15V_FLOAT] of C29
+    @(126.0000 mm, 142.0000 mm): PTH pad 2 [/PRI_HI] of C29
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.4000 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(118.0000 mm, 84.0000 mm): PTH pad 1 [/+15V_FLOAT] of C20
+    @(120.0000 mm, 84.0000 mm): PTH pad 2 [/PRI_HI] of C20
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.4000 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(124.0000 mm, 142.0000 mm): PTH pad 1 [/+15V_FLOAT] of C29
+    @(126.0000 mm, 142.0000 mm): PTH pad 2 [/PRI_HI] of C29
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.6350 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(113.0000 mm, 144.0000 mm): PTH pad 1 [/V_RAW_FLT] of U6
+    @(115.5400 mm, 144.0000 mm): PTH pad 2 [/PRI_HI] of U6
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.6350 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(113.0000 mm, 144.0000 mm): PTH pad 1 [/V_RAW_FLT] of U6
+    @(115.5400 mm, 144.0000 mm): PTH pad 2 [/PRI_HI] of U6
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.6350 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(118.0800 mm, 144.0000 mm): PTH pad 3 [/+15V_FLOAT] of U6
+    @(115.5400 mm, 144.0000 mm): PTH pad 2 [/PRI_HI] of U6
+[clearance]: Clearance violation (netclass 'Pri_HV' clearance 0.6500 mm; actual 0.6350 mm)
+    Rule: netclass 'Pri_HV'; error
+    @(118.0800 mm, 144.0000 mm): PTH pad 3 [/+15V_FLOAT] of U6
+    @(115.5400 mm, 144.0000 mm): PTH pad 2 [/PRI_HI] of U6
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(188.5000 mm, 102.0000 mm): Track [/GND_SEC] on B.Cu, length 5.6569 mm
+    @(188.0000 mm, 106.0000 mm): PTH pad 1 [/+13V8_OUT] of C7
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(0.0000 mm, 0.0000 mm): Rectangle on Edge.Cuts
+    @(216.5000 mm, 109.2400 mm): Value field of J2 (13.8V_16A_OUT)
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(79.0000 mm, 83.5000 mm): Via [/ISENSE_RAW] on F.Cu - B.Cu
+    @(78.5000 mm, 84.0000 mm): Via [/ISENSE_RAW] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(72.6200 mm, 90.0000 mm): PTH pad 8 [/VREF] of U1
+    @(73.0000 mm, 89.5000 mm): Via [/VREF] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(55.5000 mm, 130.0000 mm): Via [/AUX_DRAIN] on F.Cu - B.Cu
+    @(56.1600 mm, 130.0000 mm): PTH pad 2 [/AUX_DRAIN] of D7
+[holes_co_located]: Drilled holes co-located
+    Local override; warning
+    @(96.0000 mm, 107.5000 mm): Via [/GND_PRI] on F.Cu - B.Cu
+    @(96.0000 mm, 107.5000 mm): Via [/GND_PRI] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(107.0000 mm, 120.5000 mm): Via [/GND_PRI] on F.Cu - B.Cu
+    @(106.5000 mm, 120.0000 mm): PTH pad 2 [/GND_PRI] of C25
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0180 mm)
+    Rule: board setup constraints; warning
+    @(164.5000 mm, 121.0000 mm): Via [/+13V8_OUT] on F.Cu - B.Cu
+    @(164.0000 mm, 120.0000 mm): PTH pad 1 [/+13V8_OUT] of R6
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.1560 mm)
+    Rule: board setup constraints; warning
+    @(97.2400 mm, 68.0000 mm): PTH pad 2 [/LO_DRV] of R2
+    @(98.0000 mm, 69.0000 mm): Via [/LO_DRV] on F.Cu - B.Cu
+[holes_co_located]: Drilled holes co-located
+    Local override; warning
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(102.0000 mm, 94.1600 mm): PTH pad 5 [/PRI_HI] of U2
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(161.0000 mm, 105.5000 mm): Via [/GND_SEC] on F.Cu - B.Cu
+    @(161.0000 mm, 106.0000 mm): PTH pad 2 [/GND_SEC] of C5
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(29.5000 mm, 133.0000 mm): Via [/V_RAW_PRI] on F.Cu - B.Cu
+    @(30.0000 mm, 132.5000 mm): Via [/V_RAW_PRI] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(109.6200 mm, 94.1600 mm): PTH pad 10 [/PWM_OUT] of U2
+    @(110.0000 mm, 94.0000 mm): Via [/PWM_OUT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(208.0000 mm, 114.0000 mm): PTH pad 1 [/+13V8_OUT] of J2
+    @(207.0000 mm, 115.0000 mm): Via [/+13V8_OUT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(79.5000 mm, 137.5000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+    @(79.6200 mm, 137.6200 mm): PTH pad 6 [/PRI_HI] of T2
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(44.0000 mm, 110.0000 mm): PTH pad 1 [Net-(T2-PRI_DOT)] of R13
+    @(44.0000 mm, 110.5000 mm): Via [Net-(T2-PRI_DOT)] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(101.5000 mm, 67.5000 mm): Via [/ISENSE_RAW] on F.Cu - B.Cu
+    @(174.0000 mm, 132.0000 mm): PTH pad 1 [/TL431_REF] of TP9
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(102.0000 mm, 94.1600 mm): PTH pad 5 [/PRI_HI] of U2
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(128.1800 mm, 104.5400 mm): PTH pad 4 [/COMP] of U7
+    @(128.5000 mm, 105.0000 mm): Via [/COMP] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(107.0000 mm, 120.5000 mm): Via [/GND_PRI] on F.Cu - B.Cu
+    @(106.5000 mm, 120.0000 mm): PTH pad 2 [/GND_PRI] of C25
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(161.0000 mm, 105.5000 mm): Via [/GND_SEC] on F.Cu - B.Cu
+    @(161.0000 mm, 106.0000 mm): PTH pad 2 [/GND_SEC] of C5
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(55.5000 mm, 130.0000 mm): Via [/AUX_DRAIN] on F.Cu - B.Cu
+    @(56.1600 mm, 130.0000 mm): PTH pad 2 [/AUX_DRAIN] of D7
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(208.0000 mm, 114.0000 mm): PTH pad 1 [/+13V8_OUT] of J2
+    @(207.0000 mm, 115.0000 mm): Via [/+13V8_OUT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(44.0000 mm, 110.0000 mm): PTH pad 1 [Net-(T2-PRI_DOT)] of R13
+    @(44.0000 mm, 110.5000 mm): Via [Net-(T2-PRI_DOT)] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.1560 mm)
+    Rule: board setup constraints; warning
+    @(97.2400 mm, 68.0000 mm): PTH pad 2 [/LO_DRV] of R2
+    @(98.0000 mm, 69.0000 mm): Via [/LO_DRV] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0180 mm)
+    Rule: board setup constraints; warning
+    @(164.5000 mm, 121.0000 mm): Via [/+13V8_OUT] on F.Cu - B.Cu
+    @(164.0000 mm, 120.0000 mm): PTH pad 1 [/+13V8_OUT] of R6
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(79.5000 mm, 137.5000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+    @(79.6200 mm, 137.6200 mm): PTH pad 6 [/PRI_HI] of T2
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(101.5000 mm, 67.5000 mm): Via [/ISENSE_RAW] on F.Cu - B.Cu
+    @(174.0000 mm, 132.0000 mm): PTH pad 1 [/TL431_REF] of TP9
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(72.6200 mm, 90.0000 mm): PTH pad 8 [/VREF] of U1
+    @(73.0000 mm, 89.5000 mm): Via [/VREF] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(102.0000 mm, 94.1600 mm): PTH pad 5 [/PRI_HI] of U2
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(102.0000 mm, 94.1600 mm): PTH pad 5 [/PRI_HI] of U2
+    @(101.5000 mm, 94.0000 mm): Via [/PRI_HI] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(109.6200 mm, 94.1600 mm): PTH pad 10 [/PWM_OUT] of U2
+    @(110.0000 mm, 94.0000 mm): Via [/PWM_OUT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(128.1800 mm, 104.5400 mm): PTH pad 4 [/COMP] of U7
+    @(128.5000 mm, 105.0000 mm): Via [/COMP] on F.Cu - B.Cu
+[lib_footprint_mismatch]: Footprint 'C_Disc_D10.5mm_W5.0mm_P10.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(137.0000 mm, 74.0000 mm): Footprint C10
+[lib_footprint_mismatch]: Footprint 'C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(46.0000 mm, 48.0000 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(46.0000 mm, 78.0000 mm): Footprint C4
+[lib_footprint_mismatch]: Footprint 'TO-220-2_Horizontal_TabDown' does not match copy in library 'Package_TO_SOT_THT'
+    Local override; warning
+    @(65.0000 mm, 42.0000 mm): Footprint D2
+[lib_footprint_mismatch]: Footprint 'TO-220-2_Horizontal_TabDown' does not match copy in library 'Package_TO_SOT_THT'
+    Local override; warning
+    @(89.0000 mm, 42.0000 mm): Footprint D3
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'
+    Local override; warning
+    @(10.0000 mm, 22.0000 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'TermBlock_MKDS5_2P_P9.52mm_32A' does not match copy in library 'Custom_Magnetics'
+    Local override; warning
+    @(208.0000 mm, 114.0000 mm): Footprint J2
+[lib_footprint_mismatch]: Footprint 'SOT-23' does not match copy in library 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(48.0000 mm, 88.0000 mm): Footprint Q3
+[lib_footprint_mismatch]: Footprint 'DIP-4_W7.62mm' does not match copy in library 'Package_DIP'
+    Local override; warning
+    @(135.8000 mm, 104.5400 mm): Footprint U7
+[lib_footprint_mismatch]: Footprint 'SOT-23' does not match copy in library 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(154.0000 mm, 124.0000 mm): Footprint U8
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(136.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(137.3700 mm, 76.6200 mm): Segment of C10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(136.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(126.6300 mm, 71.3800 mm): Segment of C10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0893 mm)
+    Rule: board setup constraints silk; warning
+    @(132.0000 mm, 62.5000 mm): Value field of T1 (CF139EE4220_24T_12T)
+    @(136.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(109.0000 mm, 24.0000 mm): Rectangle of T1 on F.Silkscreen
+    @(136.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(132.0000 mm, 149.0000 mm): PCB text 'ISOLATION MOAT 8mm' on F.Silkscreen
+    @(136.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(128.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(137.3700 mm, 76.6200 mm): Segment of C10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(128.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(126.6300 mm, 71.3800 mm): Segment of C10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(132.0000 mm, 62.5000 mm): Value field of T1 (CF139EE4220_24T_12T)
+    @(128.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(109.0000 mm, 24.0000 mm): Rectangle of T1 on F.Silkscreen
+    @(128.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(132.0000 mm, 149.0000 mm): PCB text 'ISOLATION MOAT 8mm' on F.Silkscreen
+    @(128.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(174.0000 mm, 132.0000 mm): Circle of TP9 on F.Silkscreen
+    @(132.0000 mm, 149.0000 mm): PCB text 'ISOLATION MOAT 8mm' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(132.0000 mm, 149.0000 mm): PCB text 'ISOLATION MOAT 8mm' on F.Silkscreen
+    @(174.0000 mm, 129.8520 mm): Reference field of TP9
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(201.7500 mm, 118.7600 mm): Rectangle of J2 on F.Silkscreen
+    @(216.5000 mm, 109.2400 mm): Value field of J2 (13.8V_16A_OUT)
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(174.0000 mm, 129.8520 mm): Reference field of TP9
+    @(72.6200 mm, 72.6800 mm): Rectangle of R5 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(137.0000 mm, 74.0000 mm): PTH pad 1 [/GND_SEC] of C10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(135.8000 mm, 104.5400 mm): PTH pad 1 [Net-(R16-Pad2)] of U7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(135.8000 mm, 102.0000 mm): PTH pad 2 [/TL431_K] of U7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(128.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(127.0000 mm, 74.0000 mm): PTH pad 2 [/GND_PRI] of C10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(128.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(128.1800 mm, 102.0000 mm): PTH pad 3 [/GND_PRI] of U7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(128.0000 mm, 2.0000 mm): Segment on F.Silkscreen
+    @(128.1800 mm, 104.5400 mm): PTH pad 4 [/COMP] of U7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(132.0000 mm, 149.0000 mm): PCB text 'ISOLATION MOAT 8mm' on F.Silkscreen
+    @(174.0000 mm, 132.0000 mm): PTH pad 1 [/TL431_REF] of TP9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(47.2400 mm, 88.3900 mm): Segment of Q3 on B.Silkscreen
+    @(47.0625 mm, 88.0000 mm): Pad 3 [/GND_PRI] of Q3 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(48.7600 mm, 88.5600 mm): Segment of Q3 on B.Silkscreen
+    @(48.9375 mm, 88.9500 mm): Pad 2 [/COMP] of Q3 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.7000 mm, 87.6200 mm): Polygon of Q3 on B.Silkscreen
+    @(47.0625 mm, 88.0000 mm): Pad 3 [/GND_PRI] of Q3 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(48.7600 mm, 86.4400 mm): Segment of Q3 on B.Silkscreen
+    @(48.9375 mm, 87.0500 mm): Pad 1 [Net-(D6-A)] of Q3 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.2400 mm, 124.3900 mm): Segment of U8 on B.Silkscreen
+    @(153.0625 mm, 124.0000 mm): Pad 3 [/GND_SEC] of U8 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.7000 mm, 123.6200 mm): Polygon of U8 on B.Silkscreen
+    @(153.0625 mm, 124.0000 mm): Pad 3 [/GND_SEC] of U8 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.7600 mm, 122.4400 mm): Segment of U8 on B.Silkscreen
+    @(154.9375 mm, 123.0500 mm): Pad 1 [/TL431_K] of U8 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.7600 mm, 124.5600 mm): Segment of U8 on B.Silkscreen
+    @(154.9375 mm, 124.9500 mm): Pad 2 [/TL431_REF] of U8 on B.Cu
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(80.0000 mm, 97.1500 mm): Reference field of C11
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(80.0000 mm, 100.8500 mm): Value field of C11 (100nF_50V_X7R)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(80.0000 mm, 99.0000 mm): Footprint text of C11 (C11)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 100.1500 mm): Reference field of C12
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 103.8500 mm): Value field of C12 (100nF_50V_X7R)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 102.0000 mm): Footprint text of C12 (C12)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 86.1500 mm): Reference field of C13
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 89.8500 mm): Value field of C13 (2.2nF_50V_C0G)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 88.0000 mm): Footprint text of C13 (C13)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(71.0000 mm, 80.1500 mm): Reference field of C14
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(71.0000 mm, 83.8500 mm): Value field of C14 (4.7nF_50V_C0G)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(71.0000 mm, 82.0000 mm): Footprint text of C14 (C14)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(80.0000 mm, 90.1500 mm): Reference field of C16
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(80.0000 mm, 93.8500 mm): Value field of C16 (220pF_50V_C0G)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(80.0000 mm, 92.0000 mm): Footprint text of C16 (C16)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(91.0000 mm, 97.1500 mm): Reference field of C18
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(91.0000 mm, 100.8500 mm): Value field of C18 (100nF_50V_X7R)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(91.0000 mm, 99.0000 mm): Footprint text of C18 (C18)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(118.0000 mm, 92.1500 mm): Reference field of C21
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(118.0000 mm, 95.8500 mm): Value field of C21 (100nF_50V_X7R)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(118.0000 mm, 94.0000 mm): Footprint text of C21 (C21)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(144.0000 mm, 126.1500 mm): Reference field of C26
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(144.0000 mm, 129.8500 mm): Value field of C26 (100nF_50V_X7R)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(144.0000 mm, 128.0000 mm): Footprint text of C26 (C26)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(160.0000 mm, 93.1500 mm): Reference field of C8
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(160.0000 mm, 96.8500 mm): Value field of C8 (10uF_50V_X7R)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(160.0000 mm, 95.0000 mm): Footprint text of C8 (C8)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(172.0000 mm, 93.1500 mm): Reference field of C9
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(172.0000 mm, 96.8500 mm): Value field of C9 (100nF_50V_X7R)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(172.0000 mm, 95.0000 mm): Footprint text of C9 (C9)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 79.0000 mm): Reference field of D6
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 83.1000 mm): Value field of D6 (1N4148W)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 79.0000 mm): Footprint text of D6 (D6)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 85.6000 mm): Reference field of Q3
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 90.4000 mm): Value field of Q3 (MMBT3906)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 88.0000 mm): Footprint text of Q3 (Q3)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(80.0000 mm, 82.1700 mm): Reference field of R10
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(80.0000 mm, 85.8300 mm): Value field of R10 (470R)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(80.0000 mm, 84.0000 mm): Footprint text of R10 (R10)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(95.0000 mm, 106.1700 mm): Reference field of R11
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(95.0000 mm, 109.8300 mm): Value field of R11 (10k)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(95.0000 mm, 108.0000 mm): Footprint text of R11 (R11)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(28.0000 mm, 130.1700 mm): Reference field of R14
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(28.0000 mm, 133.8300 mm): Value field of R14 (10R)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(28.0000 mm, 132.0000 mm): Footprint text of R14 (R14)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(20.0000 mm, 140.1700 mm): Reference field of R15
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(20.0000 mm, 143.8300 mm): Value field of R15 (1k)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(20.0000 mm, 142.0000 mm): Footprint text of R15 (R15)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(144.0000 mm, 110.1700 mm): Reference field of R17
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(144.0000 mm, 113.8300 mm): Value field of R17 (1k)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(144.0000 mm, 112.0000 mm): Footprint text of R17 (R17)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(144.0000 mm, 120.1700 mm): Reference field of R18
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(144.0000 mm, 123.8300 mm): Value field of R18 (4.7k)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(144.0000 mm, 122.0000 mm): Footprint text of R18 (R18)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(162.0000 mm, 128.1700 mm): Reference field of R19
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(162.0000 mm, 131.8300 mm): Value field of R19 (4.53k_1%)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(162.0000 mm, 130.0000 mm): Footprint text of R19 (R19)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(162.0000 mm, 134.1700 mm): Reference field of R20
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(162.0000 mm, 137.8300 mm): Value field of R20 (1.00k_1%)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(162.0000 mm, 136.0000 mm): Footprint text of R20 (R20)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(192.0000 mm, 128.1700 mm): Reference field of R21
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(192.0000 mm, 131.8300 mm): Value field of R21 (2.2k)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(192.0000 mm, 130.0000 mm): Footprint text of R21 (R21)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(64.0000 mm, 35.1700 mm): Reference field of R3
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(64.0000 mm, 38.8300 mm): Value field of R3 (10k)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(64.0000 mm, 37.0000 mm): Footprint text of R3 (R3)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(88.0000 mm, 35.1700 mm): Reference field of R4
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(88.0000 mm, 38.8300 mm): Value field of R4 (10k)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(88.0000 mm, 37.0000 mm): Footprint text of R4 (R4)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 93.1700 mm): Reference field of R7
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 96.8300 mm): Value field of R7 (6.04k_1%)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(56.0000 mm, 95.0000 mm): Footprint text of R7 (R7)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(62.0000 mm, 80.1700 mm): Reference field of R8
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(62.0000 mm, 83.8300 mm): Value field of R8 (3.3k)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(62.0000 mm, 82.0000 mm): Footprint text of R8 (R8)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 95.1700 mm): Reference field of R9
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 98.8300 mm): Value field of R9 (10k)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(48.0000 mm, 97.0000 mm): Footprint text of R9 (R9)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(154.0000 mm, 121.6000 mm): Reference field of U8
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(154.0000 mm, 126.4000 mm): Value field of U8 (TL431DBZ)
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(154.0000 mm, 124.0000 mm): Footprint text of U8 (U8)
+
+** Found 3 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.9375 mm, 88.9500 mm): Pad 2 [/COMP] of Q3 on B.Cu
+    @(62.5000 mm, 90.5000 mm): Track [/COMP] on F.Cu, length 9.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.2400 mm, 68.0000 mm): PTH pad 2 [/HO_DRV] of R1
+    @(102.0000 mm, 99.2400 mm): PTH pad 7 [/HO_DRV] of U2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(93.4500 mm, 108.0000 mm): Pad 1 [Net-(J3-Pin_2)] of R11 on B.Cu
+    @(109.6200 mm, 91.6200 mm): PTH pad 11 [Net-(J3-Pin_2)] of U2
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

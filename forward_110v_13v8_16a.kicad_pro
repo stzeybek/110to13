@@ -257,7 +257,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "2.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -765,13 +765,18 @@
       {
         "filename": "forward_110v_13v8_16a.kicad_sch",
         "name": "forward_110v_13v8_16a",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "db48e190-3f17-4182-8c77-b404d4b834af"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "db48e190-3f17-4182-8c77-b404d4b834af",
+      "forward_110v_13v8_16a"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

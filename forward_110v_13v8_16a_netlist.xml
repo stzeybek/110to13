@@ -2,17 +2,17 @@
 <export version="E">
   <design>
     <source>c:\suleyman\flyback\110to13\forward_110v_13v8_16a.kicad_sch</source>
-    <date>2026-12-30T14:10:18</date>
+    <date>2026-12-30T16:50:41</date>
     <tool>Eeschema 10.0.4</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
-        <title>110 VDC to 13.8 VDC / 16 A Isolated Two-Switch Forward Converter</title>
+        <title>110 VDC to 13.8 VDC / 16 A Two-Switch Forward Converter (Single-Sided Prototype)</title>
         <company>Power Electronics Engineering</company>
-        <rev>1.0</rev>
+        <rev>2.0</rev>
         <date>2026-12-30</date>
         <source>forward_110v_13v8_16a.kicad_sch</source>
-        <comment number="1" value="UC2845N + IR2113PBF + 2x IRFP4332PbF + COSMO CF139EE4220 + ETD44 45uH + MBR60200PT"/>
-        <comment number="2" value="Preliminary Engineering Release — Ready for Schematic &amp; Placement Review"/>
+        <comment number="1" value="UC2845N + IR2113PBF + 2x IRFP250N (IRFP4332 alt) + VIPer22A Dual Aux + CF139EE4220 + ETD44 45uH"/>
+        <comment number="2" value="Single-Sided Manual-Etch Prototype (B.Cu copper + F.Cu jumpers, SMD on B.Cu)"/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
         <comment number="5" value=""/>
@@ -33,12 +33,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
       <property name="MPN" value="Nichicon LGU2E221MELA"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>0285343a-77ad-4e90-895c-2e54960a3bbe</tstamps>
+      <tstamps>8698095c-3351-43e5-b41f-b936a43b57b2</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -57,12 +59,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
       <property name="MPN" value="Nichicon LGU2E221MELA"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d715b1f1-a183-437a-9167-015a7555e3a9</tstamps>
+      <tstamps>3553cab5-9fee-4e2c-87c8-76eebcaeabca</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -81,12 +85,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="WIMA MKP4F042206B"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>994f62d5-8ea3-4a68-a29a-ecc91d7e5dbd</tstamps>
+      <tstamps>1ca87b86-f6b2-4d64-92d7-d8137802aa08</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -105,12 +111,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="WIMA MKP4F042206B"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>2afd4512-4ccb-4bac-8e39-dd1dfb317452</tstamps>
+      <tstamps>bbff0f50-ca77-41ed-a347-58155276462c</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -129,12 +137,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
       <property name="MPN" value="Panasonic EEU-FR1V102"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4f76b87f-5359-447a-978d-a2d80ce8a282</tstamps>
+      <tstamps>69d2e9d4-f5d8-4dd8-8e89-42a178d5bda0</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -153,12 +163,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
       <property name="MPN" value="Panasonic EEU-FR1V102"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4d4f42eb-dd2b-4631-b2eb-c1979e0d866c</tstamps>
+      <tstamps>9ff28ed7-0fd7-4c34-8fcf-15a6e685c4ad</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -177,12 +189,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
       <property name="MPN" value="Panasonic EEU-FR1V102"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>e84dc96a-3844-47da-9f5b-56b025a20121</tstamps>
+      <tstamps>c16f7467-087e-48e8-ac32-0198470bc734</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -201,12 +215,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM31CR71H106K"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>116f3cb0-b345-40c0-b6a1-90ccc9aec8e2</tstamps>
+      <tstamps>4e309c49-f687-4882-82f0-8167ffc35fe6</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -225,12 +241,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM319R71H104K"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b4c5e882-2daf-4acb-a1dc-8a58897b0e9d</tstamps>
+      <tstamps>dad372cd-d9a5-4fb9-bdbb-dbfa91c1e900</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -249,12 +267,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata DE1E3KX222M"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4dba5d8e-fcb6-4af9-aded-5acad3d87640</tstamps>
+      <tstamps>d4480b75-870d-40ce-b906-6a2441ba2870</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -273,12 +293,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM319R71H104K"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>846c083d-6481-44f4-9abd-1801520e02f2</tstamps>
+      <tstamps>86257ba4-eb39-4582-aad3-e8f245974bd2</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -297,12 +319,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM319R71H104K"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a4aa1253-da24-411b-8ee2-aa7b4776e560</tstamps>
+      <tstamps>f70a38cb-84e2-490d-a882-b1f35f666f07</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -321,12 +345,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM3195C1H222J"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4be0c78a-ef1b-48f1-987d-12b2e57ec316</tstamps>
+      <tstamps>9f513c96-a49f-417a-8ebc-aff3e5bccaf4</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -345,12 +371,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM3195C1H472J"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>245360f6-97fc-4a53-b283-0c4f94799583</tstamps>
+      <tstamps>29f285c6-af3a-433e-87a4-6a3e69ce787c</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -369,12 +397,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
       <property name="MPN" value="Panasonic EEU-FR1E4R7"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ac1a9186-173e-4536-b0f9-abbd00e83183</tstamps>
+      <tstamps>8d29ad1d-195f-4105-88f4-7c334d8bf618</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -393,12 +423,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM3195C1H221J"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>387636b8-58ad-4d40-9a0b-83e16e2b4e8a</tstamps>
+      <tstamps>434cabc9-16c3-4411-819f-6bff0bbd0166</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -417,12 +449,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
       <property name="MPN" value="Panasonic EEU-FR1V100"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9e52ab9c-b527-483e-a1c3-5b643cda519b</tstamps>
+      <tstamps>4c02dcf2-54d1-4b8f-8d84-23b4e99a2f1d</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -441,36 +475,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM319R71H104K"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a2907214-644c-49a7-af60-bdbe9e7cdb48</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="C19">
-      <value>10uF_35V</value>
-      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
-      <fields>
-        <field name="MPN">Panasonic EEU-FR1V100</field>
-        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
-      <property name="MPN" value="Panasonic EEU-FR1V100"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>926c76e4-b3d9-4931-982e-7626283f89b6</tstamps>
+      <tstamps>d41e2bf4-a0e5-47d6-bd6a-43e8a56db482</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -489,12 +501,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
       <property name="MPN" value="Panasonic EEU-FR1V100"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>366f0835-e3d4-420b-a4aa-f0f51430e4dd</tstamps>
+      <tstamps>ffcdebdf-83f4-4c55-bfb5-b60466a187f6</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -513,12 +527,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM319R71H104K"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>87d20715-4140-4fa0-aacb-c56a40c1dfe4</tstamps>
+      <tstamps>77ebe08d-6981-4e0f-92bd-c16abe0e0716</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -529,20 +545,22 @@
       </units>
     </comp>
     <comp ref="C22">
-      <value>100nF_50V_X7R</value>
-      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <value>10uF_250V</value>
+      <footprint>Capacitor_THT:CP_Radial_D10.0mm_P5.00mm</footprint>
       <fields>
-        <field name="MPN">Murata GRM319R71H104K</field>
-        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="MPN">Panasonic EEU-EE2E100</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D10.0mm_P5.00mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
-      <property name="MPN" value="Murata GRM319R71H104K"/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="Panasonic EEU-EE2E100"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>aa54aacc-ddf1-4d72-a247-2ddfb52e028d</tstamps>
+      <tstamps>98038405-5001-4265-9563-6a199f7afce6</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -553,20 +571,22 @@
       </units>
     </comp>
     <comp ref="C23">
-      <value>10uF_25V</value>
-      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
+      <value>2.2nF_400V</value>
+      <footprint>Capacitor_THT:C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4</footprint>
       <fields>
-        <field name="MPN">Panasonic EEU-FR1E100</field>
-        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</field>
+        <field name="MPN">WIMA MKP4G012202B</field>
+        <field name="Footprint">Capacitor_THT:C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
-      <property name="MPN" value="Panasonic EEU-FR1E100"/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="WIMA MKP4G012202B"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>0785c5e7-e443-45ed-9607-1c1882f0cecf</tstamps>
+      <tstamps>570fff43-0f43-42cc-bdf4-518deb3832b5</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -577,20 +597,22 @@
       </units>
     </comp>
     <comp ref="C24">
-      <value>220uF_35V</value>
-      <footprint>Capacitor_THT:CP_Radial_D10.0mm_P5.00mm</footprint>
+      <value>22uF_35V</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
       <fields>
-        <field name="MPN">Panasonic EEU-FC1V221</field>
-        <field name="Footprint">Capacitor_THT:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="MPN">Panasonic EEU-FR1V220</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
-      <property name="MPN" value="Panasonic EEU-FC1V221"/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="Panasonic EEU-FR1V220"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a4af23ce-e69b-4ec9-9d0e-c10d172fdb24</tstamps>
+      <tstamps>6494d99e-9f1d-4ff4-85b6-7d14e04f29c4</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -601,20 +623,22 @@
       </units>
     </comp>
     <comp ref="C25">
-      <value>100nF_50V_X7R</value>
-      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <value>100uF_35V</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
       <fields>
-        <field name="MPN">Murata GRM319R71H104K</field>
-        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="MPN">Panasonic EEU-FR1V101</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
-      <property name="MPN" value="Murata GRM319R71H104K"/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="Panasonic EEU-FR1V101"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ae7ead53-a6d5-46f7-8ec7-c7e0ef2559f4</tstamps>
+      <tstamps>588b0a8b-368c-4739-9d19-0b1e7b7af17f</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -633,12 +657,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="MPN" value="Murata GRM319R71H104K"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4620111c-6533-4d94-a13e-e23ce406b799</tstamps>
+      <tstamps>3f26d0ea-b20f-4687-bc05-d9c613411e1b</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -649,20 +675,22 @@
       </units>
     </comp>
     <comp ref="C27">
-      <value>100nF_50V_X7R</value>
-      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <value>10uF_35V</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
       <fields>
-        <field name="MPN">Murata GRM319R71H104K</field>
-        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="MPN">Panasonic EEU-FR1V100</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C" description=""/>
-      <property name="MPN" value="Murata GRM319R71H104K"/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="Panasonic EEU-FR1V100"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>5b935bcf-93cf-4e1f-bdeb-918494e423b1</tstamps>
+      <tstamps>c269c555-36d2-428b-8ace-4383a461174b</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -673,20 +701,48 @@
       </units>
     </comp>
     <comp ref="C28">
-      <value>1uF_25V</value>
+      <value>100uF_35V</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
+      <fields>
+        <field name="MPN">Panasonic EEU-FR1V101</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="Panasonic EEU-FR1V101"/>
+      <property name="Sheetname" value="forward_110v_13v8_16a"/>
+      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a5c7a87-0613-4d9b-a229-5dec48ce4600</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>10uF_35V</value>
       <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
       <fields>
-        <field name="MPN">Panasonic EEU-FR1E1R0</field>
+        <field name="MPN">Panasonic EEU-FR1V100</field>
         <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="C_Pol" description=""/>
-      <property name="MPN" value="Panasonic EEU-FR1E1R0"/>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="Panasonic EEU-FR1V100"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>6d2c6321-4c9e-4791-8cac-88fd45610efc</tstamps>
+      <tstamps>fdb6eade-d475-445a-b2cb-82c3da8601ee</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -697,170 +753,157 @@
       </units>
     </comp>
     <comp ref="D1">
-      <value>1.5KE180A</value>
+      <value>1.5KE160A_TVS</value>
       <footprint>Diode_THT:D_DO-201AD_P15.24mm_Horizontal</footprint>
       <fields>
-        <field name="MPN">Littelfuse 1.5KE180A</field>
+        <field name="MPN">Littelfuse 1.5KE160A</field>
         <field name="Footprint">Diode_THT:D_DO-201AD_P15.24mm_Horizontal</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="D_TVS" description=""/>
-      <property name="MPN" value="Littelfuse 1.5KE180A"/>
+      <libsource lib="Device" part="D_Zener" description="Zener diode"/>
+      <property name="MPN" value="Littelfuse 1.5KE160A"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>94c868c4-9e44-401e-b900-6ba18863a418</tstamps>
+      <tstamps>3cca0f9e-45a4-479b-9c7d-256c8ec97ace</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
+            <pin num="2"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="D2">
       <value>STTH5R06D</value>
-      <footprint>Package_TO_SOT_THT:TO-220-2_Vertical</footprint>
+      <footprint>Package_TO_SOT_THT:TO-220-2_Horizontal_TabDown</footprint>
       <fields>
         <field name="MPN">STMicro STTH5R06D</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-220-2_Vertical</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-220-2_Horizontal_TabDown</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="D" description=""/>
+      <libsource lib="Device" part="D" description="Diode"/>
       <property name="MPN" value="STMicro STTH5R06D"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>48fe6b09-1ddc-4a47-97fd-214e45c50d62</tstamps>
+      <tstamps>dfed5dbe-c3a7-4b97-80e5-e99889b32035</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
+            <pin num="2"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="D3">
       <value>STTH5R06D</value>
-      <footprint>Package_TO_SOT_THT:TO-220-2_Vertical</footprint>
+      <footprint>Package_TO_SOT_THT:TO-220-2_Horizontal_TabDown</footprint>
       <fields>
         <field name="MPN">STMicro STTH5R06D</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-220-2_Vertical</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-220-2_Horizontal_TabDown</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="D" description=""/>
+      <libsource lib="Device" part="D" description="Diode"/>
       <property name="MPN" value="STMicro STTH5R06D"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9723ca22-37d9-4de3-a615-443ede56280d</tstamps>
+      <tstamps>dd6c76ba-50b4-422a-848d-8509723875b5</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
+            <pin num="2"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="D4">
       <value>MBR60200PT</value>
-      <footprint>Package_TO_SOT_THT:TO-247-3_Vertical</footprint>
+      <footprint>Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown</footprint>
       <fields>
         <field name="MPN">PANJIT MBR60200PT_T0_00001</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-247-3_Vertical</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="MBR60200PT" description=""/>
+      <libsource lib="Device" part="D_Schottky_Dual_CommonCathode_AKA" description="Dual Schottky diode, common cathode on pin 2"/>
       <property name="MPN" value="PANJIT MBR60200PT_T0_00001"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f3585c48-cbc0-4641-bbdc-7e4cbba4d693</tstamps>
+      <tstamps>129b3ba3-89c0-4861-b4fd-b413c3a09e11</tstamps>
       <units>
         <unit name="A">
           <pins>
             <pin num="1"/>
+            <pin num="2"/>
             <pin num="3"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="D5">
-      <value>1.5KE18A</value>
-      <footprint>Diode_THT:D_DO-201AD_P15.24mm_Horizontal</footprint>
-      <fields>
-        <field name="MPN">Littelfuse 1.5KE18A</field>
-        <field name="Footprint">Diode_THT:D_DO-201AD_P15.24mm_Horizontal</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="D_TVS" description=""/>
-      <property name="MPN" value="Littelfuse 1.5KE18A"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>bd8b2a36-39e8-449d-a93e-241d02b59826</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="2"/>
-            <pin num="1"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="D6">
-      <value>1N4148</value>
-      <footprint>Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal</footprint>
+      <value>1N4148W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
       <fields>
-        <field name="MPN">Vishay 1N4148</field>
-        <field name="Footprint">Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal</field>
+        <field name="MPN">Vishay 1N4148W</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="D" description=""/>
-      <property name="MPN" value="Vishay 1N4148"/>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="MPN" value="Vishay 1N4148W"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>762f0b93-7e2e-4370-b2c5-0efd3013d4b3</tstamps>
+      <tstamps>fad37d30-ac98-43a7-bdee-594f575696f9</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
+            <pin num="2"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="D7">
-      <value>1N4746A_18V</value>
+      <value>UF4007</value>
       <footprint>Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</footprint>
       <fields>
-        <field name="MPN">onsemi 1N4746A</field>
+        <field name="MPN">Vishay UF4007</field>
         <field name="Footprint">Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="D_Zener" description=""/>
-      <property name="MPN" value="onsemi 1N4746A"/>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="MPN" value="Vishay UF4007"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d1d4ec77-7e15-41a5-9310-c173e3c4e326</tstamps>
+      <tstamps>4de86a16-8542-4b48-aa52-cdd7722c1423</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
+            <pin num="2"/>
           </pins>
         </unit>
       </units>
@@ -874,17 +917,19 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="D" description=""/>
+      <libsource lib="Device" part="D" description="Diode"/>
       <property name="MPN" value="Vishay UF4007"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b38a6bb4-3556-4556-baf3-453d28529826</tstamps>
+      <tstamps>7760c9ed-c4c8-42f1-a771-46d5da78d044</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
+            <pin num="2"/>
           </pins>
         </unit>
       </units>
@@ -898,17 +943,19 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="D" description=""/>
+      <libsource lib="Device" part="D" description="Diode"/>
       <property name="MPN" value="Vishay UF4007"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>77d504c8-6540-43bc-8784-be573653612b</tstamps>
+      <tstamps>0a9eddb1-9ff8-428c-80e3-e384bca5a8ea</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
+            <pin num="2"/>
           </pins>
         </unit>
       </units>
@@ -922,17 +969,19 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="D_Zener" description=""/>
+      <libsource lib="Device" part="D_Zener" description="Zener diode"/>
       <property name="MPN" value="onsemi 1N4746A"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4a7e024f-5aed-4565-a590-98086fdcbb06</tstamps>
+      <tstamps>025d4e17-489a-45be-88fe-ed212685563a</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
+            <pin num="2"/>
           </pins>
         </unit>
       </units>
@@ -946,41 +995,19 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="LED" description=""/>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
       <property name="MPN" value="Kingbright WP7113GD"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>2a7d8a5a-07e5-477f-bbc8-ad218af4b4bd</tstamps>
+      <tstamps>2eddf030-1232-4025-b7a7-230a8066d336</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="D13">
-      <value>LED_RED_FAULT</value>
-      <footprint>LED_THT:LED_D5.0mm</footprint>
-      <fields>
-        <field name="MPN">Kingbright WP7113ID</field>
-        <field name="Footprint">LED_THT:LED_D5.0mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="LED" description=""/>
-      <property name="MPN" value="Kingbright WP7113ID"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>f5faa642-340d-4c6a-b497-601f9c912054</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
             <pin num="2"/>
-            <pin num="1"/>
           </pins>
         </unit>
       </units>
@@ -994,12 +1021,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="Fuse" description=""/>
+      <libsource lib="Device" part="Fuse" description="Fuse"/>
       <property name="MPN" value="Littelfuse 047706.3MXP"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b86293f6-b615-4c9a-ace8-538c36b6c4d5</tstamps>
+      <tstamps>8cdd99df-0611-4bf5-af5c-adf729e5b8e0</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1018,12 +1047,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="Conn_2P" description=""/>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
       <property name="MPN" value="Phoenix 1711026"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>502deb45-01e9-4b59-a746-1be781b8ca1e</tstamps>
+      <tstamps>245ae1cb-22c9-4825-b39c-d0f813767b76</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1042,12 +1073,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="Conn_2P" description=""/>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
       <property name="MPN" value="Phoenix 1714971 MKDS 5/2-9.52"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a6c43287-7da1-496f-8635-7df03cc85766</tstamps>
+      <tstamps>8f490840-1625-4d63-b7ec-d33f36cba1ca</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1058,20 +1091,48 @@
       </units>
     </comp>
     <comp ref="J3">
-      <value>NTC_10K_B3950</value>
-      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <value>MAN_DISABLE</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
       <fields>
-        <field name="MPN">JST B2B-XH-A</field>
-        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="MPN">PinHeader 1x2</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="Conn_2P" description=""/>
-      <property name="MPN" value="JST B2B-XH-A"/>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="PinHeader 1x2"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>aa002775-141b-462b-a6f6-29b40523449a</tstamps>
+      <tstamps>3c2250ee-6fe2-43d8-a4a7-a1fcd6ede8bd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>AUX_15V_TEST</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">PinHeader 1x2</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="PinHeader 1x2"/>
+      <property name="Sheetname" value="forward_110v_13v8_16a"/>
+      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2883da28-288e-435a-843c-0c49f84c19e2</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1095,7 +1156,7 @@
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>6466e18a-ce33-465f-8e68-a03c86f92dcc</tstamps>
+      <tstamps>78cbe71e-dcfb-4690-850d-380a340a717a</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1107,45 +1168,23 @@
         </unit>
       </units>
     </comp>
-    <comp ref="L2">
-      <value>1mH_0.4A</value>
-      <footprint>Inductor_THT:L_Radial_D10.5mm_P5.00mm_Abacron_AISR-01</footprint>
-      <fields>
-        <field name="MPN">Bourns RL875S-102K</field>
-        <field name="Footprint">Inductor_THT:L_Radial_D10.5mm_P5.00mm_Abacron_AISR-01</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="L_Std" description=""/>
-      <property name="MPN" value="Bourns RL875S-102K"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>12ab4d1c-2857-4beb-913f-a40323eda506</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="Q1">
-      <value>IRFP4332PbF</value>
-      <footprint>Package_TO_SOT_THT:TO-247-3_Vertical</footprint>
+      <value>IRFP250N</value>
+      <footprint>Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown</footprint>
       <fields>
-        <field name="MPN">Infineon IRFP4332PbF</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-247-3_Vertical</field>
+        <field name="MPN">Infineon IRFP250NPbF</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="Q_NMOS_GDS" description=""/>
-      <property name="MPN" value="Infineon IRFP4332PbF"/>
+      <libsource lib="Transistor_FET" part="IRF540N" description="33A Id, 100V Vds, HEXFET N-Channel MOSFET, TO-220"/>
+      <property name="MPN" value="Infineon IRFP250NPbF"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="HEXFET N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="TO?220*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d735e208-c046-471a-8f19-3ffd3b9743bb</tstamps>
+      <tstamps>c01c2fa6-6c5a-4adb-9d1f-d1fda5e6c38d</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1157,20 +1196,22 @@
       </units>
     </comp>
     <comp ref="Q2">
-      <value>IRFP4332PbF</value>
-      <footprint>Package_TO_SOT_THT:TO-247-3_Vertical</footprint>
+      <value>IRFP250N</value>
+      <footprint>Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown</footprint>
       <fields>
-        <field name="MPN">Infineon IRFP4332PbF</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-247-3_Vertical</field>
+        <field name="MPN">Infineon IRFP250NPbF</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="Q_NMOS_GDS" description=""/>
-      <property name="MPN" value="Infineon IRFP4332PbF"/>
+      <libsource lib="Transistor_FET" part="IRF540N" description="33A Id, 100V Vds, HEXFET N-Channel MOSFET, TO-220"/>
+      <property name="MPN" value="Infineon IRFP250NPbF"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="HEXFET N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="TO?220*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8bc30b28-e4f3-4e18-ab08-5d80d6d3d6ed</tstamps>
+      <tstamps>87878848-258b-421b-ae21-1ea4ec52ef37</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1182,51 +1223,27 @@
       </units>
     </comp>
     <comp ref="Q3">
-      <value>2N3906</value>
-      <footprint>Package_TO_SOT_THT:TO-92_Inline_Wide</footprint>
+      <value>MMBT3906</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
       <fields>
-        <field name="MPN">onsemi 2N3906BU</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
+        <field name="MPN">onsemi MMBT3906LT1G</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="Q_PNP_EBC" description=""/>
-      <property name="MPN" value="onsemi 2N3906BU"/>
+      <libsource lib="Transistor_BJT" part="Q_PNP_BEC" description="PNP transistor, base/emitter/collector"/>
+      <property name="MPN" value="onsemi MMBT3906LT1G"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="BJT"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8a3031a0-70fe-4c22-ba1e-85e76f74264d</tstamps>
+      <tstamps>0684d8a9-36dc-46ab-81d9-ecf57b4e086e</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="2"/>
             <pin num="1"/>
             <pin num="3"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="Q4">
-      <value>2N3906</value>
-      <footprint>Package_TO_SOT_THT:TO-92_Inline_Wide</footprint>
-      <fields>
-        <field name="MPN">onsemi 2N3906BU</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="Q_PNP_EBC" description=""/>
-      <property name="MPN" value="onsemi 2N3906BU"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>67dd83b5-d293-48f1-a416-af2c54a8a962</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
             <pin num="2"/>
-            <pin num="1"/>
-            <pin num="3"/>
           </pins>
         </unit>
       </units>
@@ -1240,12 +1257,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo MFR-50 10R"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c1055af4-e99c-43fe-a1b5-d16bcba438bd</tstamps>
+      <tstamps>7b0c80b7-2551-45f6-9ae0-2aa8338c4f98</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1264,12 +1283,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo MFR-50 10R"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>947902d6-c022-49b5-9946-4298fbb00f69</tstamps>
+      <tstamps>6db72b39-05d9-4bef-b064-c049748b0b17</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1281,19 +1302,21 @@
     </comp>
     <comp ref="R3">
       <value>10k</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
       <fields>
-        <field name="MPN">Yageo MFR-25 10k</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
+        <field name="MPN">Yageo RC1206 10k</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 10k"/>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="Yageo RC1206 10k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f6c70330-100e-43ce-956f-bb8dcf402aff</tstamps>
+      <tstamps>c92c256c-d5cb-405c-a8b5-fa1e4f4e9d78</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1305,19 +1328,21 @@
     </comp>
     <comp ref="R4">
       <value>10k</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
       <fields>
-        <field name="MPN">Yageo MFR-25 10k</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
+        <field name="MPN">Yageo RC1206 10k</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 10k"/>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="Yageo RC1206 10k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b28e27f4-f08e-4bf1-90a6-6b7305fd0c6d</tstamps>
+      <tstamps>da1792d8-0966-4261-890a-f419857efa43</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1336,12 +1361,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Vishay LVR05R0910FE70"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>6f9052db-f5b4-43f9-a8a9-7ae103f44db3</tstamps>
+      <tstamps>c9184f24-4d36-4a3f-a5fd-fd83b2731498</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1360,12 +1387,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Vishay PR01 470R"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>5cbdd9a3-bc88-4bae-974d-0483ebb3d870</tstamps>
+      <tstamps>d67d2af4-8f41-4c5e-ac4a-42dfaa15cf00</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1384,12 +1413,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo RC1206 6.04k 1%"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>94346917-3597-47d9-a76d-2bbb9d953caa</tstamps>
+      <tstamps>e536c3d1-e617-46f6-bee0-fc3615b5bfa4</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1408,12 +1439,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo RC1206 3.3k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>53cd5f9a-24c2-4802-bc76-8a16371220ac</tstamps>
+      <tstamps>eb754131-4be5-4a05-a975-4f1be754f371</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1425,19 +1458,21 @@
     </comp>
     <comp ref="R9">
       <value>10k</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
       <fields>
-        <field name="MPN">Yageo MFR-25 10k</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
+        <field name="MPN">Yageo RC1206 10k</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 10k"/>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="Yageo RC1206 10k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f4c98806-5b0f-4ad9-9e3c-9955dda58e1d</tstamps>
+      <tstamps>63e0d0aa-90c0-432b-9d2d-c3b4888c7383</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1456,12 +1491,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo RC1206 470R"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c874c28b-4eb9-4c76-bc81-46af20866a06</tstamps>
+      <tstamps>bdd789e8-a141-4c28-9743-90d02c0f2922</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1480,12 +1517,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo RC1206 10k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>43bdcf4c-b254-4aae-988c-8c52a41da5a4</tstamps>
+      <tstamps>c987cd5c-2ff0-43f7-b5fc-279771e2eae2</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1504,12 +1543,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Vishay NFR25 10R"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>09c03e1b-374e-458d-90e0-706b41e092f4</tstamps>
+      <tstamps>45541fc0-013b-4cad-ac01-750d61b11e7b</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1520,20 +1561,22 @@
       </units>
     </comp>
     <comp ref="R13">
-      <value>12k_1%</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <value>47k_1W</value>
+      <footprint>Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal</footprint>
       <fields>
-        <field name="MPN">Yageo RC1206 12k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="MPN">Vishay PR01 47k</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 12k"/>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="Vishay PR01 47k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>cd615061-cb05-4f1a-bb0a-73d57464a39d</tstamps>
+      <tstamps>f38bb88e-5742-444c-888f-9eccf6381f97</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1544,20 +1587,22 @@
       </units>
     </comp>
     <comp ref="R14">
-      <value>1.5k_1%</value>
+      <value>10R</value>
       <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
       <fields>
-        <field name="MPN">Yageo RC1206 1.5k</field>
+        <field name="MPN">Yageo RC1206 10R</field>
         <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 1.5k"/>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="Yageo RC1206 10R"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9c4ad115-0d97-44da-bd82-65317aaf8f9b</tstamps>
+      <tstamps>41185164-1b5c-4948-bdca-1d1e78d9f571</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1568,20 +1613,22 @@
       </units>
     </comp>
     <comp ref="R15">
-      <value>2.2k_0.5W</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
       <fields>
-        <field name="MPN">Yageo MFR-50 2.2k</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
+        <field name="MPN">Yageo RC1206 1k</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-50 2.2k"/>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="Yageo RC1206 1k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c95ade3a-6644-4afe-ad2b-f077b5feaf5e</tstamps>
+      <tstamps>0407c935-eaa2-4326-abb3-09cb4cd2621e</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1600,12 +1647,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo MFR-25 1k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>3f660edb-a6f9-4ae8-bc74-dc02f3bf9c8f</tstamps>
+      <tstamps>59490936-598b-4565-b3f9-789a51b00dac</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1624,12 +1673,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo RC1206 1k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9fd389ce-57fa-4e4c-9455-d5d20f2e8749</tstamps>
+      <tstamps>b82fc81e-4226-41ae-9f2d-cc5aec0043fd</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1648,12 +1699,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo RC1206 4.7k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>22fc6116-ac0c-4e96-9b51-62363ebb2d08</tstamps>
+      <tstamps>d85dfe9b-44fe-4aff-bc56-8072f3f6bb1e</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1665,19 +1718,21 @@
     </comp>
     <comp ref="R19">
       <value>4.53k_1%</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
       <fields>
-        <field name="MPN">Yageo MFR-25 4.53k 1%</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
+        <field name="MPN">Yageo RC1206 4.53k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 4.53k 1%"/>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="Yageo RC1206 4.53k 1%"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>0e2d35a8-6246-4ec4-a8be-07b2726fd5ce</tstamps>
+      <tstamps>6ea269de-bda5-4f2a-8e3f-6baba6ba9fed</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1689,19 +1744,21 @@
     </comp>
     <comp ref="R20">
       <value>1.00k_1%</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
       <fields>
-        <field name="MPN">Yageo MFR-25 1.00k 1%</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
+        <field name="MPN">Yageo RC1206 1.00k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 1.00k 1%"/>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="Yageo RC1206 1.00k 1%"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>875edaa8-d605-4c12-a361-ba110d35af94</tstamps>
+      <tstamps>1fa579e9-a606-4f2b-8fed-cdb682d4d539</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1720,396 +1777,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
+      <libsource lib="Device" part="R" description="Resistor"/>
       <property name="MPN" value="Yageo RC1206 2.2k"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>e48cbb32-04a3-4d00-834f-aeed79b92d19</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R22">
-      <value>75k_1%</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
-      <fields>
-        <field name="MPN">Yageo MFR-25 75k</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 75k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>f21ef948-ff13-49b8-80e7-1765a84ec04f</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R23">
-      <value>75k_1%</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
-      <fields>
-        <field name="MPN">Yageo MFR-25 75k</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 75k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>2a4cf6f9-2db0-4ab7-ab81-d14205bdb84d</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R24">
-      <value>5.1k_1%</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 5.1k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 5.1k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>b6942798-88f0-42ac-81be-4f4fefd1c34a</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R25">
-      <value>11.8k_1%</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 11.8k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 11.8k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>e75c7b0c-0431-4f87-a0c3-475d3b6f01bd</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R26">
-      <value>10k_1%</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 10k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 10k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>85910be4-9787-402b-8c65-39023dafc553</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R27">
-      <value>510R_1%</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 510R</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 510R"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>f187c232-012d-4116-a682-846a5ab77a80</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R28">
-      <value>10k_1%</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 10k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 10k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>f3a794d2-f3b6-431b-b377-8de2f31adb89</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R29">
-      <value>10k_1%</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 10k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 10k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>eb89ab3d-2135-4edd-bd62-d1b99f396e31</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R30">
-      <value>100k_1%</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 100k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 100k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>584b52d9-9145-4988-85d3-2ce6344d8985</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R31">
-      <value>9.1k_1%</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 9.1k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 9.1k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>ddfcdf9c-f00d-48cc-ade6-aaa718e9ff48</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R32">
-      <value>22k</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 22k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 22k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>15a6f535-a3d6-4c9c-a7fd-710c3c16f3f7</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R33">
-      <value>10k</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 10k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 10k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>4ce35c62-a8e7-4ea0-a347-e95c3dbcc940</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R34">
-      <value>3.3k</value>
-      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
-      <fields>
-        <field name="MPN">Yageo RC1206 3.3k</field>
-        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo RC1206 3.3k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>344d2865-aafc-49cd-a030-a59dc1311d87</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R35">
-      <value>5.49k_1%</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
-      <fields>
-        <field name="MPN">Yageo MFR-25 5.49k 1%</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 5.49k 1%"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>36f29330-9feb-441a-a7e3-5f5a231ceae5</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R36">
-      <value>1.00k_1%</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
-      <fields>
-        <field name="MPN">Yageo MFR-25 1.00k 1%</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 1.00k 1%"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>cf9c4a1e-f957-4a66-bcc4-a7606a65c26a</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R37">
-      <value>1k</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
-      <fields>
-        <field name="MPN">Yageo MFR-25 1k</field>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="R" description=""/>
-      <property name="MPN" value="Yageo MFR-25 1k"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>502da341-5c44-4d5a-b30d-9d9d5be43c2b</tstamps>
+      <tstamps>250ce1a9-6dda-4662-878f-5f7614590323</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2133,7 +1808,35 @@
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>0c72621a-d54d-4e9e-a7fb-62f2557ca0b6</tstamps>
+      <tstamps>8d0635b0-0678-496a-b8d4-b7e1c2e5b916</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T2">
+      <value>CS234090_100_36_36</value>
+      <footprint>Custom_Magnetics:Transformer_CS234090_Aux_6P</footprint>
+      <fields>
+        <field name="MPN">CS234090U6378-00</field>
+        <field name="Footprint">Custom_Magnetics:Transformer_CS234090_Aux_6P</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Custom_Magnetics" part="T_CS234090_100_36_36" description=""/>
+      <property name="MPN" value="CS234090U6378-00"/>
+      <property name="Sheetname" value="forward_110v_13v8_16a"/>
+      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8fef244b-fdf5-4f22-b594-a5f1e5117344</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2156,12 +1859,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ec982b6f-d94d-4f1f-b60d-6e817db3e5f9</tstamps>
+      <tstamps>5fdec6ff-906d-4397-91db-18ba29f4de3f</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2179,12 +1884,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>56693dda-6d10-4517-91a5-ffba89217b1e</tstamps>
+      <tstamps>31ab4cde-e08f-44e7-88f3-064e48719c27</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2202,12 +1909,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d2b6a998-b746-4c21-b750-7a1f2638684a</tstamps>
+      <tstamps>7a55c744-cc39-40b0-b30b-4607ad8476dd</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2225,12 +1934,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d94d0399-24ac-41f5-9486-b6c522853b79</tstamps>
+      <tstamps>d7517a56-0102-48a4-8666-7094bdac503c</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2248,12 +1959,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>34bc31a1-a0bd-45c4-8da3-767a8367f709</tstamps>
+      <tstamps>e81c6bd1-d87a-4f6c-968e-0780104705c1</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2263,7 +1976,7 @@
       </units>
     </comp>
     <comp ref="TP6">
-      <value>TP_AUX15</value>
+      <value>TP_15V_PRI</value>
       <footprint>TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm</footprint>
       <fields>
         <field name="MPN">Keystone 5000</field>
@@ -2271,12 +1984,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>2075621b-49a6-4beb-8664-3aa5be4a4969</tstamps>
+      <tstamps>efe7d1a2-df8b-4ed7-becd-7e47369a5012</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2286,7 +2001,7 @@
       </units>
     </comp>
     <comp ref="TP7">
-      <value>TP_GND_P</value>
+      <value>TP_15V_FLT</value>
       <footprint>TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm</footprint>
       <fields>
         <field name="MPN">Keystone 5000</field>
@@ -2294,12 +2009,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ba034506-0a1f-493b-a7bf-1536e9d2d928</tstamps>
+      <tstamps>8ad78e3a-f4d2-4982-aa7a-429cb68ca8ec</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2317,12 +2034,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>5fd6d699-106d-4502-bcf6-acaab2aecd1d</tstamps>
+      <tstamps>4eaae408-7590-4951-a561-eeb7be18cdcf</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2340,12 +2059,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b42ade1e-8d35-4534-a62a-81c664cbe099</tstamps>
+      <tstamps>1e5ab0cb-2642-4f12-8394-75da34d56d71</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2363,12 +2084,14 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TestPoint" description=""/>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
       <property name="MPN" value="Keystone 5000"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a6198601-2b0e-4f3b-a859-1fe8891b7947</tstamps>
+      <tstamps>8eb5c39b-0770-48b0-a486-cd10a5dca6df</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2386,23 +2109,25 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="UC2845N" description=""/>
+      <libsource lib="Regulator_Controller" part="UC3845_DIP8" description="Current-Mode PWM Controllers, 50% Duty Cycle, 8.4V/7.6V UVLO, PDIP-8"/>
       <property name="MPN" value="TI UC2845N"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="SMPS PWM Controller"/>
+      <property name="ki_fp_filters" value="DIP*W7.62mm*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>49e90dbc-9cec-4042-a9ea-c5f78b602113</tstamps>
+      <tstamps>3553a0d7-efc5-4052-99a0-89109ff2353c</tstamps>
       <units>
         <unit name="A">
           <pins>
             <pin num="1"/>
             <pin num="2"/>
-            <pin num="3"/>
+            <pin num="8"/>
             <pin num="4"/>
             <pin num="7"/>
-            <pin num="8"/>
-            <pin num="6"/>
             <pin num="5"/>
+            <pin num="6"/>
+            <pin num="3"/>
           </pins>
         </unit>
       </units>
@@ -2416,198 +2141,122 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="IR2113PBF" description=""/>
+      <libsource lib="Driver_FET" part="IR2113" description="High and Low Side Driver, 600V, 2.0/2.0A, PDIP-14"/>
       <property name="MPN" value="Infineon IR2113PBF"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="Gate Driver"/>
+      <property name="ki_fp_filters" value="DIP*W7.62mm*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>776f1d43-f1f7-4b8a-9b9f-d35c7830d9bc</tstamps>
+      <tstamps>26a1b70d-2014-45c7-bfd1-9c50e8383e8e</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="9"/>
             <pin num="10"/>
             <pin num="12"/>
             <pin num="11"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="14"/>
             <pin num="13"/>
+            <pin num="9"/>
+            <pin num="2"/>
             <pin num="6"/>
             <pin num="7"/>
             <pin num="5"/>
             <pin num="3"/>
             <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="U3">
-      <value>B1515S-2WR3</value>
-      <footprint>Custom_Magnetics:Converter_B1515S_2WR3_SIP4</footprint>
-      <fields>
-        <field name="MPN">Mornsun B1515S-2WR3</field>
-        <field name="Footprint">Custom_Magnetics:Converter_B1515S_2WR3_SIP4</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="B1515S_2WR3" description=""/>
-      <property name="MPN" value="Mornsun B1515S-2WR3"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>6d8f7ef0-da4b-4e55-8147-c35256aa469c</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="2"/>
-            <pin num="1"/>
-            <pin num="4"/>
-            <pin num="3"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="U4">
-      <value>LNK306PN</value>
-      <footprint>Custom_Magnetics:DIP-8-7_LNK306PN_W7.62mm</footprint>
+      <value>VIPer22A</value>
+      <footprint>Package_DIP:DIP-8_W7.62mm</footprint>
       <fields>
-        <field name="MPN">Power Int. LNK306PN</field>
-        <field name="Footprint">Custom_Magnetics:DIP-8-7_LNK306PN_W7.62mm</field>
+        <field name="MPN">STMicro VIPER22ADIP-E</field>
+        <field name="Footprint">Package_DIP:DIP-8_W7.62mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="LNK306PN" description=""/>
-      <property name="MPN" value="Power Int. LNK306PN"/>
+      <libsource lib="Regulator_Switching" part="VIPer22ADIP-E" description="Low power OFF-line SMPS primary switcher"/>
+      <property name="MPN" value="STMicro VIPER22ADIP-E"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="SMPS"/>
+      <property name="ki_fp_filters" value="DIP*W7.62mm*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ab64fa1a-4aa1-43f1-a79f-5fe25686bfe8</tstamps>
+      <tstamps>db680e72-9524-457c-8730-09a4dfbb444e</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="5"/>
-            <pin num="4"/>
             <pin num="3"/>
-            <pin num="1"/>
-            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
             <pin num="7"/>
+            <pin num="2"/>
             <pin num="8"/>
+            <pin num="1"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="U5">
-      <value>TL431ILPR</value>
-      <footprint>Package_TO_SOT_THT:TO-92_Inline_Wide</footprint>
+      <value>L7815CV</value>
+      <footprint>Package_TO_SOT_THT:TO-220-3_Vertical</footprint>
       <fields>
-        <field name="MPN">TI TL431ILPR</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
+        <field name="MPN">STMicro L7815CV</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-220-3_Vertical</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="TL431LP" description=""/>
-      <property name="MPN" value="TI TL431ILPR"/>
+      <libsource lib="Regulator_Linear" part="L7815" description="Positive 1.5A 35V Linear Regulator, Fixed Output 15V, TO-220/TO-263/TO-252"/>
+      <property name="MPN" value="STMicro L7815CV"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="Voltage Regulator 1.5A Positive"/>
+      <property name="ki_fp_filters" value="TO?252* TO?263* TO?220*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>66d59740-db3e-489c-8297-f4f67f19bfa4</tstamps>
+      <tstamps>9d9208c8-71ca-411a-8ecb-07e011a192a5</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="3"/>
-            <pin num="2"/>
             <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="U6">
-      <value>VO617A-3</value>
-      <footprint>Package_DIP:DIP-4_W7.62mm</footprint>
+      <value>L7815CV</value>
+      <footprint>Package_TO_SOT_THT:TO-220-3_Vertical</footprint>
       <fields>
-        <field name="MPN">Vishay VO617A-3</field>
-        <field name="Footprint">Package_DIP:DIP-4_W7.62mm</field>
+        <field name="MPN">STMicro L7815CV</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-220-3_Vertical</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="VO617A" description=""/>
-      <property name="MPN" value="Vishay VO617A-3"/>
+      <libsource lib="Regulator_Linear" part="L7815" description="Positive 1.5A 35V Linear Regulator, Fixed Output 15V, TO-220/TO-263/TO-252"/>
+      <property name="MPN" value="STMicro L7815CV"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="Voltage Regulator 1.5A Positive"/>
+      <property name="ki_fp_filters" value="TO?252* TO?263* TO?220*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d03a9ecc-5579-41a9-861e-96ecbd4a7ece</tstamps>
+      <tstamps>ba41d294-a409-4eba-837a-bb7fecd06fc0</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="4"/>
-            <pin num="3"/>
             <pin num="1"/>
             <pin num="2"/>
+            <pin num="3"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="U7">
-      <value>LM339N</value>
-      <footprint>Package_DIP:DIP-14_W7.62mm</footprint>
-      <fields>
-        <field name="MPN">TI LM339N</field>
-        <field name="Footprint">Package_DIP:DIP-14_W7.62mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="LM339N_Quad" description=""/>
-      <property name="MPN" value="TI LM339N"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>0f553166-5a58-4d91-87dd-c7fbb6798ae3</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="5"/>
-            <pin num="4"/>
-            <pin num="7"/>
-            <pin num="6"/>
-            <pin num="9"/>
-            <pin num="8"/>
-            <pin num="11"/>
-            <pin num="10"/>
-            <pin num="3"/>
-            <pin num="2"/>
-            <pin num="1"/>
-            <pin num="14"/>
-            <pin num="13"/>
-            <pin num="12"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="U8">
-      <value>TL431ILPR</value>
-      <footprint>Package_TO_SOT_THT:TO-92_Inline_Wide</footprint>
-      <fields>
-        <field name="MPN">TI TL431ILPR</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Custom_Magnetics" part="TL431LP" description=""/>
-      <property name="MPN" value="TI TL431ILPR"/>
-      <property name="Sheetname" value="forward_110v_13v8_16a"/>
-      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>39495fe1-8607-4e9d-8d6d-6d68dc20f6ed</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="3"/>
-            <pin num="2"/>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="U9">
       <value>VO617A-3</value>
       <footprint>Package_DIP:DIP-4_W7.62mm</footprint>
       <fields>
@@ -2616,207 +2265,86 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Custom_Magnetics" part="VO617A" description=""/>
+      <libsource lib="Isolator" part="PC817" description="DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"/>
       <property name="MPN" value="Vishay VO617A-3"/>
       <property name="Sheetname" value="forward_110v_13v8_16a"/>
       <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="NPN DC Optocoupler"/>
+      <property name="ki_fp_filters" value="DIP*W7.62mm*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9b213220-6fe0-4b3d-8a19-bd521bb9a1cb</tstamps>
+      <tstamps>d8c25cd4-8dab-4ad4-abce-309f79475cb9</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="4"/>
-            <pin num="3"/>
             <pin num="1"/>
             <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>TL431DBZ</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="MPN">TI TL431IDBZR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Reference_Voltage" part="TL431DBZ" description="Shunt Regulator, SOT-23"/>
+      <property name="MPN" value="TI TL431IDBZR"/>
+      <property name="Sheetname" value="forward_110v_13v8_16a"/>
+      <property name="Sheetfile" value="forward_110v_13v8_16a.kicad_sch"/>
+      <property name="ki_keywords" value="diode device shunt regulator"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8b7c86a-c894-4776-a3da-f19a8efebe9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
           </pins>
         </unit>
       </units>
     </comp>
   </components>
   <libparts>
-    <libpart lib="Custom_Magnetics" part="B1515S_2WR3">
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
       <fields>
-        <field name="Reference">U</field>
-        <field name="Value">B1515S-2WR3</field>
-        <field name="Footprint">Custom_Magnetics:Converter_B1515S_2WR3_SIP4</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="-VIN" type="passive"/>
-        <pin num="2" name="+VIN" type="passive"/>
-        <pin num="3" name="-VO" type="passive"/>
-        <pin num="4" name="+VO" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="C">
-      <fields>
-        <field name="Reference">C</field>
-        <field name="Value">C</field>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
-        <field name="Description"/>
+        <field name="Description">test point</field>
       </fields>
       <pins>
-        <pin num="1" name="" type="passive"/>
-        <pin num="2" name="" type="passive"/>
+        <pin num="1" name="1" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="Custom_Magnetics" part="C_Pol">
-      <fields>
-        <field name="Reference">C</field>
-        <field name="Value">C_Pol</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="+" type="passive"/>
-        <pin num="2" name="-" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="Conn_2P">
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
       <fields>
         <field name="Reference">J</field>
         <field name="Value">Conn_01x02</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
-        <field name="Description"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
       </fields>
       <pins>
         <pin num="1" name="Pin_1" type="passive"/>
         <pin num="2" name="Pin_2" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="D">
-      <fields>
-        <field name="Reference">D</field>
-        <field name="Value">D</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="A" type="passive"/>
-        <pin num="2" name="K" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="D_TVS">
-      <fields>
-        <field name="Reference">D</field>
-        <field name="Value">D_TVS</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="A" type="passive"/>
-        <pin num="2" name="K" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="D_Zener">
-      <fields>
-        <field name="Reference">D</field>
-        <field name="Value">D_Zener</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="A" type="passive"/>
-        <pin num="2" name="K" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="Fuse">
-      <fields>
-        <field name="Reference">F</field>
-        <field name="Value">Fuse</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-        <pin num="2" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="IR2113PBF">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IR2113PBF</field>
-        <field name="Footprint">Package_DIP:DIP-14_W7.62mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="LO" type="passive"/>
-        <pin num="2" name="COM" type="passive"/>
-        <pin num="3" name="VCC" type="passive"/>
-        <pin num="5" name="VS" type="passive"/>
-        <pin num="6" name="VB" type="passive"/>
-        <pin num="7" name="HO" type="passive"/>
-        <pin num="9" name="VDD" type="passive"/>
-        <pin num="10" name="HIN" type="passive"/>
-        <pin num="11" name="SD" type="passive"/>
-        <pin num="12" name="LIN" type="passive"/>
-        <pin num="13" name="VSS" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="LED">
-      <fields>
-        <field name="Reference">D</field>
-        <field name="Value">LED</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="K" type="passive"/>
-        <pin num="2" name="A" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="LM339N_Quad">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">LM339N</field>
-        <field name="Footprint">Package_DIP:DIP-14_W7.62mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="OUT_OV" type="passive"/>
-        <pin num="2" name="OUT_UV" type="passive"/>
-        <pin num="3" name="VCC" type="passive"/>
-        <pin num="4" name="UV_IN-" type="passive"/>
-        <pin num="5" name="UV_IN+" type="passive"/>
-        <pin num="6" name="OV_IN-" type="passive"/>
-        <pin num="7" name="OV_IN+" type="passive"/>
-        <pin num="8" name="OT_IN-" type="passive"/>
-        <pin num="9" name="OT_IN+" type="passive"/>
-        <pin num="10" name="OC_IN-" type="passive"/>
-        <pin num="11" name="OC_IN+" type="passive"/>
-        <pin num="12" name="GND" type="passive"/>
-        <pin num="13" name="OUT_OC" type="passive"/>
-        <pin num="14" name="OUT_OT" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="LNK306PN">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">LNK306PN</field>
-        <field name="Footprint">Custom_Magnetics:DIP-8-7_LNK306PN_W7.62mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="S" type="passive"/>
-        <pin num="2" name="S" type="passive"/>
-        <pin num="3" name="FB" type="passive"/>
-        <pin num="4" name="BP" type="passive"/>
-        <pin num="5" name="D" type="passive"/>
-        <pin num="7" name="S" type="passive"/>
-        <pin num="8" name="S" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="Custom_Magnetics" part="L_ETD44_45uH_28T">
@@ -2832,88 +2360,6 @@
         <pin num="2" name="IN_B" type="passive"/>
         <pin num="3" name="OUT_A" type="passive"/>
         <pin num="4" name="OUT_B" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="L_Std">
-      <fields>
-        <field name="Reference">L</field>
-        <field name="Value">L</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="1" type="passive"/>
-        <pin num="2" name="2" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="MBR60200PT">
-      <fields>
-        <field name="Reference">D</field>
-        <field name="Value">MBR60200PT</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-247-3_Vertical</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="A1_FWD" type="passive"/>
-        <pin num="2" name="K_TAB" type="passive"/>
-        <pin num="3" name="A2_FW" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="Q_NMOS_GDS">
-      <fields>
-        <field name="Reference">Q</field>
-        <field name="Value">IRFP4332PbF</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-247-3_Vertical</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="G" type="passive"/>
-        <pin num="2" name="D" type="passive"/>
-        <pin num="3" name="S" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="Q_PNP_EBC">
-      <fields>
-        <field name="Reference">Q</field>
-        <field name="Value">2N3906</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="E" type="passive"/>
-        <pin num="2" name="B" type="passive"/>
-        <pin num="3" name="C" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="R">
-      <fields>
-        <field name="Reference">R</field>
-        <field name="Value">R</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-        <pin num="2" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Custom_Magnetics" part="TL431LP">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">TL431ILPR</field>
-        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="REF" type="passive"/>
-        <pin num="2" name="A" type="passive"/>
-        <pin num="3" name="K" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="Custom_Magnetics" part="T_CF139EE4220_24_12">
@@ -2933,403 +2379,672 @@
         <pin num="6" name="SEC_NDOT_B" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="Custom_Magnetics" part="TestPoint">
+    <libpart lib="Custom_Magnetics" part="T_CS234090_100_36_36">
       <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">TP</field>
-        <field name="Footprint">TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm</field>
+        <field name="Reference">T</field>
+        <field name="Value">CS234090_100_36_36</field>
+        <field name="Footprint">Custom_Magnetics:Transformer_CS234090_Aux_6P</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="1" type="passive"/>
+        <pin num="1" name="PRI_DOT" type="passive"/>
+        <pin num="2" name="PRI_DRAIN" type="passive"/>
+        <pin num="3" name="SEC1_AC" type="passive"/>
+        <pin num="4" name="SEC1_DOT" type="passive"/>
+        <pin num="5" name="SEC2_AC" type="passive"/>
+        <pin num="6" name="SEC2_DOT" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="Custom_Magnetics" part="UC2845N">
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
       <fields>
-        <field name="Reference">U</field>
-        <field name="Value">UC2845N</field>
-        <field name="Footprint">Package_DIP:DIP-8_W7.62mm</field>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
         <field name="Datasheet"/>
-        <field name="Description"/>
+        <field name="Description">Unpolarized capacitor</field>
       </fields>
       <pins>
-        <pin num="1" name="COMP" type="passive"/>
-        <pin num="2" name="VFB" type="passive"/>
-        <pin num="3" name="ISENSE" type="passive"/>
-        <pin num="4" name="RT/CT" type="passive"/>
-        <pin num="5" name="GND" type="passive"/>
-        <pin num="6" name="OUT" type="passive"/>
-        <pin num="7" name="VCC" type="passive"/>
-        <pin num="8" name="VREF" type="passive"/>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="Custom_Magnetics" part="VO617A">
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
       <fields>
-        <field name="Reference">U</field>
-        <field name="Value">VO617A-3</field>
-        <field name="Footprint">Package_DIP:DIP-4_W7.62mm</field>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
         <field name="Datasheet"/>
-        <field name="Description"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D">
+      <description>Diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky_Dual_CommonCathode_AKA">
+      <description>Dual Schottky diode, common cathode on pin 2</description>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky_Dual_CommonCathode_AKA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Dual Schottky diode, common cathode on pin 2</field>
       </fields>
       <pins>
         <pin num="1" name="A" type="passive"/>
         <pin num="2" name="K" type="passive"/>
-        <pin num="3" name="E" type="passive"/>
-        <pin num="4" name="C" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Zener">
+      <description>Zener diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Zener</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Fuse">
+      <description>Fuse</description>
+      <footprints>
+        <fp>*Fuse*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Driver_FET" part="IR2113">
+      <description>High and Low Side Driver, 600V, 2.0/2.0A, PDIP-14</description>
+      <docs>https://www.infineon.com/dgdl/ir2110.pdf?fileId=5546d462533600a4015355c80333167e</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IR2113</field>
+        <field name="Footprint">Package_DIP:DIP-14_W7.62mm</field>
+        <field name="Datasheet">https://www.infineon.com/dgdl/ir2110.pdf?fileId=5546d462533600a4015355c80333167e</field>
+        <field name="Description">High and Low Side Driver, 600V, 2.0/2.0A, PDIP-14</field>
+      </fields>
+      <pins>
+        <pin num="1" name="LO" type="output"/>
+        <pin num="2" name="COM" type="power_in"/>
+        <pin num="3" name="VCC" type="power_in"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="VS" type="passive"/>
+        <pin num="6" name="VB" type="passive"/>
+        <pin num="7" name="HO" type="output"/>
+        <pin num="8" name="NC" type="no_connect"/>
+        <pin num="9" name="VDD" type="power_in"/>
+        <pin num="10" name="HIN" type="input"/>
+        <pin num="11" name="SD" type="input"/>
+        <pin num="12" name="LIN" type="input"/>
+        <pin num="13" name="VSS" type="power_in"/>
+        <pin num="14" name="NC" type="no_connect"/>
+      </pins>
+    </libpart>
+    <libpart lib="Isolator" part="PC817">
+      <description>DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4</description>
+      <docs>http://www.soselectronic.cz/a_info/resource/d/pc817.pdf</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PC817</field>
+        <field name="Footprint">Package_DIP:DIP-4_W7.62mm</field>
+        <field name="Datasheet">http://www.soselectronic.cz/a_info/resource/d/pc817.pdf</field>
+        <field name="Description">DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Reference_Voltage" part="TL431DBZ">
+      <description>Shunt Regulator, SOT-23</description>
+      <docs>http://www.ti.com/lit/ds/symlink/tl431.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TL431DBZ</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/tl431.pdf</field>
+        <field name="Description">Shunt Regulator, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="REF" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Controller" part="UC3845_DIP8">
+      <description>Current-Mode PWM Controllers, 50% Duty Cycle, 8.4V/7.6V UVLO, PDIP-8</description>
+      <docs>http://www.ti.com/lit/ds/symlink/uc3842.pdf</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">UC3845_DIP8</field>
+        <field name="Footprint">Package_DIP:DIP-8_W7.62mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/uc3842.pdf</field>
+        <field name="Description">Current-Mode PWM Controllers, 50% Duty Cycle, 8.4V/7.6V UVLO, PDIP-8</field>
+      </fields>
+      <pins>
+        <pin num="1" name="COMP" type="passive"/>
+        <pin num="2" name="FB" type="input"/>
+        <pin num="3" name="CS" type="input"/>
+        <pin num="4" name="RC" type="passive"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="OUT" type="output"/>
+        <pin num="7" name="VCC" type="power_in"/>
+        <pin num="8" name="VREF" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Linear" part="L7815">
+      <description>Positive 1.5A 35V Linear Regulator, Fixed Output 15V, TO-220/TO-263/TO-252</description>
+      <docs>http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf</docs>
+      <footprints>
+        <fp>TO?252*</fp>
+        <fp>TO?263*</fp>
+        <fp>TO?220*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">L7815</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf</field>
+        <field name="Description">Positive 1.5A 35V Linear Regulator, Fixed Output 15V, TO-220/TO-263/TO-252</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Switching" part="VIPer22ADIP-E">
+      <description>Low power OFF-line SMPS primary switcher</description>
+      <docs>http://www.st.com/web/en/resource/technical/document/datasheet/CD00087939.pdf</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">VIPer22ADIP-E</field>
+        <field name="Footprint">Package_DIP:DIP-8_W7.62mm</field>
+        <field name="Datasheet">http://www.st.com/web/en/resource/technical/document/datasheet/CD00087939.pdf</field>
+        <field name="Description">Low power OFF-line SMPS primary switcher</field>
+      </fields>
+      <pins>
+        <pin num="1" name="S" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="FB" type="input"/>
+        <pin num="4" name="VDD" type="power_in"/>
+        <pin num="5" name="D" type="passive"/>
+        <pin num="6" name="D" type="passive"/>
+        <pin num="7" name="D" type="passive"/>
+        <pin num="8" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_BJT" part="Q_PNP_BEC">
+      <description>PNP transistor, base/emitter/collector</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PNP_BEC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">PNP transistor, base/emitter/collector</field>
+        <field name="Sim.Device">PNP</field>
+        <field name="Sim.Pins">1=B 2=E 3=C</field>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="IRF540N">
+      <description>33A Id, 100V Vds, HEXFET N-Channel MOSFET, TO-220</description>
+      <docs>http://www.irf.com/product-info/datasheets/data/irf540n.pdf</docs>
+      <footprints>
+        <fp>TO?220*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">IRF540N</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-220-3_Vertical</field>
+        <field name="Datasheet">http://www.irf.com/product-info/datasheets/data/irf540n.pdf</field>
+        <field name="Description">33A Id, 100V Vds, HEXFET N-Channel MOSFET, TO-220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="D" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
       </pins>
     </libpart>
   </libparts>
   <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym</uri>
+    </library>
     <library logical="Custom_Magnetics">
       <uri>${KIPRJMOD}/Custom_Magnetics.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Driver_FET">
+      <uri>${KICAD10_SYMBOL_DIR}/Driver_FET.kicad_sym</uri>
+    </library>
+    <library logical="Isolator">
+      <uri>${KICAD10_SYMBOL_DIR}/Isolator.kicad_sym</uri>
+    </library>
+    <library logical="Reference_Voltage">
+      <uri>${KICAD10_SYMBOL_DIR}/Reference_Voltage.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_Controller">
+      <uri>${KICAD10_SYMBOL_DIR}/Regulator_Controller.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_Linear">
+      <uri>${KICAD10_SYMBOL_DIR}/Regulator_Linear.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_Switching">
+      <uri>${KICAD10_SYMBOL_DIR}/Regulator_Switching.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_BJT">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_FET">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
     <net code="1" name="/+13V8_OUT" class="Sec_HighCurrent">
-      <node ref="C5" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="C6" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="C7" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
       <node ref="C8" pin="1" pintype="passive"/>
       <node ref="C9" pin="1" pintype="passive"/>
-      <node ref="D5" pin="2" pinfunction="K_2" pintype="passive"/>
-      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
       <node ref="L1" pin="3" pinfunction="OUT_A_3" pintype="passive"/>
       <node ref="L1" pin="4" pinfunction="OUT_B_4" pintype="passive"/>
       <node ref="R16" pin="1" pintype="passive"/>
       <node ref="R19" pin="1" pintype="passive"/>
       <node ref="R21" pin="1" pintype="passive"/>
-      <node ref="R35" pin="1" pintype="passive"/>
-      <node ref="R37" pin="1" pintype="passive"/>
       <node ref="R6" pin="1" pintype="passive"/>
       <node ref="TP8" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="2" name="/+15V_AUX" class="Default">
-      <node ref="C11" pin="1" pintype="passive"/>
-      <node ref="C17" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="C18" pin="1" pintype="passive"/>
-      <node ref="C19" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="C24" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="C25" pin="1" pintype="passive"/>
-      <node ref="D10" pin="2" pinfunction="K_2" pintype="passive"/>
-      <node ref="D9" pin="2" pinfunction="K_2" pintype="passive"/>
-      <node ref="L2" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="Q4" pin="1" pinfunction="E_1" pintype="passive"/>
-      <node ref="R15" pin="1" pintype="passive"/>
-      <node ref="R33" pin="1" pintype="passive"/>
+    <net code="2" name="/+15V_AUX_OUT" class="Default">
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
       <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U1" pin="7" pinfunction="VCC_7" pintype="passive"/>
-      <node ref="U2" pin="3" pinfunction="VCC_3" pintype="passive"/>
-      <node ref="U2" pin="9" pinfunction="VDD_9" pintype="passive"/>
-      <node ref="U3" pin="2" pinfunction="+VIN_2" pintype="passive"/>
-      <node ref="U7" pin="3" pinfunction="VCC_3" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="OUT_3" pintype="power_out"/>
     </net>
-    <net code="3" name="/+15V_HS" class="Default">
-      <node ref="C20" pin="1" pinfunction="+_1" pintype="passive"/>
+    <net code="3" name="/+15V_FLOAT" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
       <node ref="C21" pin="1" pintype="passive"/>
-      <node ref="D7" pin="2" pinfunction="K_2" pintype="passive"/>
+      <node ref="C29" pin="1" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U2" pin="6" pinfunction="VB_6" pintype="passive"/>
-      <node ref="U3" pin="4" pinfunction="+VO_4" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="OUT_3" pintype="power_out"/>
     </net>
-    <net code="4" name="/+110V_RAW" class="Pri_Power">
-      <node ref="F1" pin="1" pintype="passive"/>
+    <net code="4" name="/+15V_PRI" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="VCC_7" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="VCC_3" pintype="power_in"/>
+      <node ref="U2" pin="9" pinfunction="VDD_9" pintype="power_in"/>
+    </net>
+    <net code="5" name="/+110V_RAW" class="Pri_Power">
+      <node ref="F1" pin="2" pintype="passive"/>
       <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
     </net>
-    <net code="5" name="/+VIN_BUS" class="Pri_Power">
-      <node ref="C1" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="C2" pin="1" pinfunction="+_1" pintype="passive"/>
+    <net code="6" name="/+VIN_BUS" class="Pri_Power">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
       <node ref="C3" pin="1" pintype="passive"/>
       <node ref="C4" pin="1" pintype="passive"/>
-      <node ref="D1" pin="2" pinfunction="K_2" pintype="passive"/>
-      <node ref="D3" pin="2" pinfunction="K_2" pintype="passive"/>
-      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="F1" pin="1" pintype="passive"/>
       <node ref="Q1" pin="2" pinfunction="D_2" pintype="passive"/>
-      <node ref="R12" pin="1" pintype="passive"/>
-      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
     </net>
-    <net code="6" name="/AUX_SW" class="Pri_HV_Switch">
-      <node ref="C22" pin="2" pintype="passive"/>
-      <node ref="C23" pin="2" pinfunction="-_2" pintype="passive"/>
-      <node ref="D8" pin="2" pinfunction="K_2" pintype="passive"/>
-      <node ref="L2" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="R14" pin="2" pintype="passive"/>
-      <node ref="U4" pin="1" pinfunction="S_1" pintype="passive"/>
-      <node ref="U4" pin="2" pinfunction="S_2" pintype="passive"/>
-      <node ref="U4" pin="7" pinfunction="S_7" pintype="passive"/>
-      <node ref="U4" pin="8" pinfunction="S_8" pintype="passive"/>
+    <net code="7" name="/AUX_DRAIN" class="Default">
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="T2" pin="2" pinfunction="PRI_DRAIN_2" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="D_8" pintype="passive"/>
     </net>
-    <net code="7" name="/COMP" class="Default">
+    <net code="8" name="/COMP" class="Default">
       <node ref="C14" pin="1" pintype="passive"/>
-      <node ref="Q3" pin="1" pinfunction="E_1" pintype="passive"/>
-      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="E_2" pintype="passive"/>
       <node ref="R8" pin="2" pintype="passive"/>
       <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="1" pinfunction="COMP_1" pintype="passive"/>
-      <node ref="U6" pin="4" pinfunction="C_4" pintype="passive"/>
+      <node ref="U7" pin="4" pintype="passive"/>
     </net>
-    <net code="8" name="/FAULT_N" class="Default">
-      <node ref="Q4" pin="2" pinfunction="B_2" pintype="passive"/>
-      <node ref="R33" pin="2" pintype="passive"/>
-      <node ref="U7" pin="1" pinfunction="OUT_OV_1" pintype="passive"/>
-      <node ref="U7" pin="13" pinfunction="OUT_OC_13" pintype="passive"/>
-      <node ref="U7" pin="14" pinfunction="OUT_OT_14" pintype="passive"/>
-      <node ref="U7" pin="2" pinfunction="OUT_UV_2" pintype="passive"/>
-      <node ref="U9" pin="4" pinfunction="C_4" pintype="passive"/>
-    </net>
-    <net code="9" name="/FAULT_SD" class="Default">
-      <node ref="Q4" pin="3" pinfunction="C_3" pintype="passive"/>
-      <node ref="R11" pin="1" pintype="passive"/>
-      <node ref="R34" pin="1" pintype="passive"/>
-      <node ref="U2" pin="11" pinfunction="SD_11" pintype="passive"/>
-    </net>
-    <net code="10" name="/GND_PRI" class="Default">
-      <node ref="C1" pin="2" pinfunction="-_2" pintype="passive"/>
-      <node ref="C10" pin="1" pintype="passive"/>
+    <net code="9" name="/GND_PRI" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
       <node ref="C11" pin="2" pintype="passive"/>
       <node ref="C12" pin="2" pintype="passive"/>
       <node ref="C13" pin="2" pintype="passive"/>
       <node ref="C14" pin="2" pintype="passive"/>
-      <node ref="C15" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
       <node ref="C16" pin="2" pintype="passive"/>
-      <node ref="C17" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
       <node ref="C18" pin="2" pintype="passive"/>
-      <node ref="C19" pin="2" pinfunction="-_2" pintype="passive"/>
-      <node ref="C2" pin="2" pinfunction="-_2" pintype="passive"/>
-      <node ref="C24" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
       <node ref="C25" pin="2" pintype="passive"/>
       <node ref="C27" pin="2" pintype="passive"/>
-      <node ref="C28" pin="2" pinfunction="-_2" pintype="passive"/>
       <node ref="C3" pin="2" pintype="passive"/>
       <node ref="C4" pin="2" pintype="passive"/>
-      <node ref="D1" pin="1" pinfunction="A_1" pintype="passive"/>
-      <node ref="D10" pin="1" pinfunction="A_1" pintype="passive"/>
-      <node ref="D13" pin="1" pinfunction="K_1" pintype="passive"/>
-      <node ref="D2" pin="1" pinfunction="A_1" pintype="passive"/>
-      <node ref="D8" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
-      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
       <node ref="Q3" pin="3" pinfunction="C_3" pintype="passive"/>
       <node ref="R11" pin="2" pintype="passive"/>
-      <node ref="R15" pin="2" pintype="passive"/>
-      <node ref="R24" pin="2" pintype="passive"/>
-      <node ref="R26" pin="2" pintype="passive"/>
-      <node ref="R28" pin="2" pintype="passive"/>
-      <node ref="R31" pin="2" pintype="passive"/>
       <node ref="R5" pin="2" pintype="passive"/>
-      <node ref="TP7" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U1" pin="2" pinfunction="VFB_2" pintype="passive"/>
-      <node ref="U1" pin="5" pinfunction="GND_5" pintype="passive"/>
-      <node ref="U2" pin="13" pinfunction="VSS_13" pintype="passive"/>
-      <node ref="U2" pin="2" pinfunction="COM_2" pintype="passive"/>
-      <node ref="U3" pin="1" pinfunction="-VIN_1" pintype="passive"/>
-      <node ref="U6" pin="3" pinfunction="E_3" pintype="passive"/>
-      <node ref="U7" pin="12" pinfunction="GND_12" pintype="passive"/>
-      <node ref="U9" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="T2" pin="4" pinfunction="SEC1_DOT_4" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="FB_2" pintype="input"/>
+      <node ref="U1" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U2" pin="13" pinfunction="VSS_13" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="COM_2" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U7" pin="3" pintype="passive"/>
     </net>
-    <net code="11" name="/GND_SEC" class="Sec_HighCurrent">
-      <node ref="C10" pin="2" pintype="passive"/>
-      <node ref="C5" pin="2" pinfunction="-_2" pintype="passive"/>
-      <node ref="C6" pin="2" pinfunction="-_2" pintype="passive"/>
-      <node ref="C7" pin="2" pinfunction="-_2" pintype="passive"/>
+    <net code="10" name="/GND_SEC" class="Sec_HighCurrent">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
       <node ref="C8" pin="2" pintype="passive"/>
       <node ref="C9" pin="2" pintype="passive"/>
       <node ref="D11" pin="1" pinfunction="K_1" pintype="passive"/>
-      <node ref="D4" pin="3" pinfunction="A2_FW_3" pintype="passive"/>
-      <node ref="D5" pin="1" pinfunction="A_1" pintype="passive"/>
-      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="D4" pin="3" pinfunction="A_3" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
       <node ref="R20" pin="2" pintype="passive"/>
-      <node ref="R36" pin="2" pintype="passive"/>
       <node ref="R6" pin="2" pintype="passive"/>
       <node ref="T1" pin="5" pinfunction="SEC_NDOT_A_5" pintype="passive"/>
       <node ref="T1" pin="6" pinfunction="SEC_NDOT_B_6" pintype="passive"/>
       <node ref="TP10" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U5" pin="2" pinfunction="A_2" pintype="passive"/>
-      <node ref="U8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="A_3" pintype="passive"/>
     </net>
-    <net code="12" name="/HO_DRV" class="Default">
-      <node ref="R1" pin="1" pintype="passive"/>
-      <node ref="U2" pin="7" pinfunction="HO_7" pintype="passive"/>
+    <net code="11" name="/HO_DRV" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="HO_7" pintype="output"/>
     </net>
-    <net code="13" name="/ISENSE_RAW" class="Pri_Power">
+    <net code="12" name="/ISENSE_RAW" class="Pri_Power">
       <node ref="Q2" pin="3" pinfunction="S_3" pintype="passive"/>
       <node ref="R10" pin="1" pintype="passive"/>
       <node ref="R4" pin="2" pintype="passive"/>
       <node ref="R5" pin="1" pintype="passive"/>
       <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="14" name="/LO_DRV" class="Default">
-      <node ref="R2" pin="1" pintype="passive"/>
-      <node ref="U2" pin="1" pinfunction="LO_1" pintype="passive"/>
+    <net code="13" name="/LO_DRV" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="LO_1" pintype="output"/>
     </net>
-    <net code="15" name="/NTC_SENSE" class="Default">
-      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
-      <node ref="R29" pin="2" pintype="passive"/>
-      <node ref="U7" pin="9" pinfunction="OT_IN+_9" pintype="passive"/>
-    </net>
-    <net code="16" name="/PRI_HI" class="Pri_HV_Switch">
-      <node ref="C20" pin="2" pinfunction="-_2" pintype="passive"/>
+    <net code="14" name="/PRI_HI" class="Pri_HV_Switch">
+      <node ref="C20" pin="2" pintype="passive"/>
       <node ref="C21" pin="2" pintype="passive"/>
-      <node ref="D2" pin="2" pinfunction="K_2" pintype="passive"/>
-      <node ref="D7" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="C29" pin="2" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="Q1" pin="3" pinfunction="S_3" pintype="passive"/>
       <node ref="R3" pin="2" pintype="passive"/>
       <node ref="T1" pin="1" pinfunction="PRI_DOT_1" pintype="passive"/>
+      <node ref="T2" pin="6" pinfunction="SEC2_DOT_6" pintype="passive"/>
       <node ref="U2" pin="5" pinfunction="VS_5" pintype="passive"/>
-      <node ref="U3" pin="3" pinfunction="-VO_3" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="GND_2" pintype="power_in"/>
     </net>
-    <net code="17" name="/PRI_LO" class="Pri_HV_Switch">
-      <node ref="D3" pin="1" pinfunction="A_1" pintype="passive"/>
+    <net code="15" name="/PRI_LO" class="Pri_HV_Switch">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="Q2" pin="2" pinfunction="D_2" pintype="passive"/>
       <node ref="T1" pin="2" pinfunction="PRI_NDOT_2" pintype="passive"/>
     </net>
-    <net code="18" name="/PWM_OUT" class="Default">
+    <net code="16" name="/PWM_OUT" class="Default">
       <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U1" pin="6" pinfunction="OUT_6" pintype="passive"/>
-      <node ref="U2" pin="10" pinfunction="HIN_10" pintype="passive"/>
-      <node ref="U2" pin="12" pinfunction="LIN_12" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="OUT_6" pintype="output"/>
+      <node ref="U2" pin="10" pinfunction="HIN_10" pintype="input"/>
+      <node ref="U2" pin="12" pinfunction="LIN_12" pintype="input"/>
     </net>
-    <net code="19" name="/REF_OTP" class="Default">
-      <node ref="R30" pin="2" pintype="passive"/>
-      <node ref="R31" pin="1" pintype="passive"/>
-      <node ref="U7" pin="8" pinfunction="OT_IN-_8" pintype="passive"/>
-    </net>
-    <net code="20" name="/REF_OVP" class="Default">
-      <node ref="R27" pin="2" pintype="passive"/>
-      <node ref="R28" pin="1" pintype="passive"/>
-      <node ref="U7" pin="11" pinfunction="OC_IN+_11" pintype="passive"/>
-      <node ref="U7" pin="7" pinfunction="OV_IN+_7" pintype="passive"/>
-    </net>
-    <net code="21" name="/REF_UVLO" class="Default">
-      <node ref="R25" pin="2" pintype="passive"/>
-      <node ref="R26" pin="1" pintype="passive"/>
-      <node ref="U7" pin="4" pinfunction="UV_IN-_4" pintype="passive"/>
-    </net>
-    <net code="22" name="/RT_CT" class="Default">
+    <net code="17" name="/RT_CT" class="Default">
       <node ref="C13" pin="1" pintype="passive"/>
       <node ref="R7" pin="2" pintype="passive"/>
       <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U1" pin="4" pinfunction="RT/CT_4" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="RC_4" pintype="passive"/>
     </net>
-    <net code="23" name="/SEC_AC" class="Sec_HighCurrent">
-      <node ref="D4" pin="1" pinfunction="A1_FWD_1" pintype="passive"/>
+    <net code="18" name="/SEC_AC" class="Sec_HighCurrent">
+      <node ref="D4" pin="1" pinfunction="A_1" pintype="passive"/>
       <node ref="T1" pin="3" pinfunction="SEC_DOT_A_3" pintype="passive"/>
       <node ref="T1" pin="4" pinfunction="SEC_DOT_B_4" pintype="passive"/>
     </net>
-    <net code="24" name="/SW_SEC" class="Sec_HighCurrent">
-      <node ref="D4" pin="2" pinfunction="K_TAB_2" pintype="passive"/>
+    <net code="19" name="/SW_SEC" class="Sec_HighCurrent">
+      <node ref="D4" pin="2" pinfunction="K_2" pintype="passive"/>
       <node ref="L1" pin="1" pinfunction="IN_A_1" pintype="passive"/>
       <node ref="L1" pin="2" pinfunction="IN_B_2" pintype="passive"/>
     </net>
-    <net code="25" name="/TL431_K" class="Default">
+    <net code="20" name="/TL431_K" class="Default">
       <node ref="R17" pin="2" pintype="passive"/>
       <node ref="R18" pin="2" pintype="passive"/>
-      <node ref="U5" pin="3" pinfunction="K_3" pintype="passive"/>
-      <node ref="U6" pin="2" pinfunction="K_2" pintype="passive"/>
+      <node ref="U7" pin="2" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="K_1" pintype="passive"/>
     </net>
-    <net code="26" name="/TL431_REF" class="Default">
+    <net code="21" name="/TL431_REF" class="Default">
       <node ref="C26" pin="1" pintype="passive"/>
       <node ref="R19" pin="2" pintype="passive"/>
       <node ref="R20" pin="1" pintype="passive"/>
       <node ref="TP9" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U5" pin="1" pinfunction="REF_1" pintype="passive"/>
+      <node ref="U8" pin="2" pinfunction="REF_2" pintype="passive"/>
     </net>
-    <net code="27" name="/VIN_MON" class="Default">
-      <node ref="C27" pin="1" pintype="passive"/>
-      <node ref="R23" pin="2" pintype="passive"/>
-      <node ref="R24" pin="1" pintype="passive"/>
-      <node ref="U7" pin="5" pinfunction="UV_IN+_5" pintype="passive"/>
-      <node ref="U7" pin="6" pinfunction="OV_IN-_6" pintype="passive"/>
-    </net>
-    <net code="28" name="/VREF" class="Default">
+    <net code="22" name="/VREF" class="Default">
       <node ref="C12" pin="1" pintype="passive"/>
-      <node ref="D6" pin="2" pinfunction="K_2" pintype="passive"/>
-      <node ref="R25" pin="1" pintype="passive"/>
-      <node ref="R27" pin="1" pintype="passive"/>
-      <node ref="R29" pin="1" pintype="passive"/>
-      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="R7" pin="1" pintype="passive"/>
       <node ref="R8" pin="1" pintype="passive"/>
       <node ref="R9" pin="1" pintype="passive"/>
       <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U1" pin="8" pinfunction="VREF_8" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="VREF_8" pintype="power_out"/>
     </net>
-    <net code="29" name="Net-(C15-+)" class="Default">
-      <node ref="C15" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="D6" pin="1" pinfunction="A_1" pintype="passive"/>
-      <node ref="Q3" pin="2" pinfunction="B_2" pintype="passive"/>
-      <node ref="R9" pin="2" pintype="passive"/>
+    <net code="23" name="/V_RAW_FLT" class="Default">
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="D9" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="IN_1" pintype="power_in"/>
     </net>
-    <net code="30" name="Net-(C23-+)" class="Default">
-      <node ref="C23" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="D9" pin="1" pinfunction="A_1" pintype="passive"/>
-      <node ref="R13" pin="1" pintype="passive"/>
+    <net code="24" name="/V_RAW_PRI" class="Default">
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="D10" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D8" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="IN_1" pintype="power_in"/>
     </net>
-    <net code="31" name="Net-(C26-Pad2)" class="Default">
+    <net code="25" name="Net-(C26-Pad2)" class="Default">
       <node ref="C26" pin="2" pintype="passive"/>
       <node ref="R18" pin="1" pintype="passive"/>
     </net>
-    <net code="32" name="Net-(C28-+)" class="Default">
-      <node ref="C28" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="R32" pin="1" pintype="passive"/>
-      <node ref="U7" pin="10" pinfunction="OC_IN-_10" pintype="passive"/>
+    <net code="26" name="Net-(D6-A)" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q3" pin="1" pinfunction="B_1" pintype="input"/>
+      <node ref="R9" pin="2" pintype="passive"/>
     </net>
-    <net code="33" name="Net-(D11-A)" class="Default">
+    <net code="27" name="Net-(D7-K)" class="Default">
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+    </net>
+    <net code="28" name="Net-(D8-A)" class="Default">
+      <node ref="D8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="T2" pin="3" pinfunction="SEC1_AC_3" pintype="passive"/>
+    </net>
+    <net code="29" name="Net-(D9-A)" class="Default">
+      <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="T2" pin="5" pinfunction="SEC2_AC_5" pintype="passive"/>
+    </net>
+    <net code="30" name="Net-(D10-A)" class="Default">
+      <node ref="D10" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(D11-A)" class="Default">
       <node ref="D11" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R21" pin="2" pintype="passive"/>
     </net>
-    <net code="34" name="Net-(D13-A)" class="Default">
-      <node ref="D13" pin="2" pinfunction="A_2" pintype="passive"/>
-      <node ref="R34" pin="2" pintype="passive"/>
+    <net code="32" name="Net-(J3-Pin_2)" class="Default">
+      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="SD_11" pintype="input"/>
     </net>
-    <net code="35" name="Net-(Q1-G)" class="Default">
-      <node ref="Q1" pin="1" pinfunction="G_1" pintype="passive"/>
-      <node ref="R1" pin="2" pintype="passive"/>
+    <net code="33" name="Net-(Q1-G)" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R1" pin="1" pintype="passive"/>
       <node ref="R3" pin="1" pintype="passive"/>
     </net>
-    <net code="36" name="Net-(Q2-G)" class="Default">
-      <node ref="Q2" pin="1" pinfunction="G_1" pintype="passive"/>
-      <node ref="R2" pin="2" pintype="passive"/>
+    <net code="34" name="Net-(Q2-G)" class="Default">
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R2" pin="1" pintype="passive"/>
       <node ref="R4" pin="1" pintype="passive"/>
     </net>
-    <net code="37" name="Net-(R22-Pad2)" class="Default">
-      <node ref="R22" pin="2" pintype="passive"/>
-      <node ref="R23" pin="1" pintype="passive"/>
-    </net>
-    <net code="38" name="Net-(U1-ISENSE)" class="Default">
-      <node ref="C16" pin="1" pintype="passive"/>
-      <node ref="R10" pin="2" pintype="passive"/>
-      <node ref="U1" pin="3" pinfunction="ISENSE_3" pintype="passive"/>
-    </net>
-    <net code="39" name="Net-(U4-BP)" class="Default">
-      <node ref="C22" pin="1" pintype="passive"/>
-      <node ref="U4" pin="4" pinfunction="BP_4" pintype="passive"/>
-    </net>
-    <net code="40" name="Net-(U4-D)" class="Default">
-      <node ref="R12" pin="2" pintype="passive"/>
-      <node ref="U4" pin="5" pinfunction="D_5" pintype="passive"/>
-    </net>
-    <net code="41" name="Net-(U4-FB)" class="Default">
-      <node ref="R13" pin="2" pintype="passive"/>
-      <node ref="R14" pin="1" pintype="passive"/>
-      <node ref="U4" pin="3" pinfunction="FB_3" pintype="passive"/>
-    </net>
-    <net code="42" name="Net-(U6-A)" class="Default">
+    <net code="35" name="Net-(R16-Pad2)" class="Default">
       <node ref="R16" pin="2" pintype="passive"/>
       <node ref="R17" pin="1" pintype="passive"/>
-      <node ref="U6" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U7" pin="1" pintype="passive"/>
     </net>
-    <net code="43" name="Net-(U8-K)" class="Default">
-      <node ref="U8" pin="3" pinfunction="K_3" pintype="passive"/>
-      <node ref="U9" pin="2" pinfunction="K_2" pintype="passive"/>
+    <net code="36" name="Net-(T2-PRI_DOT)" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="T2" pin="1" pinfunction="PRI_DOT_1" pintype="passive"/>
     </net>
-    <net code="44" name="Net-(U8-REF)" class="Default">
-      <node ref="R35" pin="2" pintype="passive"/>
-      <node ref="R36" pin="1" pintype="passive"/>
-      <node ref="U8" pin="1" pinfunction="REF_1" pintype="passive"/>
+    <net code="37" name="Net-(U1-CS)" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="CS_3" pintype="input"/>
     </net>
-    <net code="45" name="Net-(U9-A)" class="Default">
-      <node ref="R37" pin="2" pintype="passive"/>
-      <node ref="U9" pin="1" pinfunction="A_1" pintype="passive"/>
+    <net code="38" name="Net-(U4-FB)" class="Default">
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="FB_3" pintype="input"/>
+    </net>
+    <net code="39" name="Net-(U4-VDD)" class="Default">
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="VDD_4" pintype="power_in"/>
+    </net>
+    <net code="40" name="unconnected-(U2-NC-Pad4)" class="Default">
+      <node ref="U2" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(U2-NC-Pad8)" class="Default">
+      <node ref="U2" pin="8" pinfunction="NC_8" pintype="no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U2-NC-Pad14)" class="Default">
+      <node ref="U2" pin="14" pinfunction="NC_14" pintype="no_connect"/>
     </net>
   </nets>
 </export>
