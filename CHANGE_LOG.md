@@ -1,5 +1,19 @@
 # Change Log — `forward_110v_13v8_16a`
 
+## Rev 2.2 (2026-12-31) — Schematic Wire Geometry & Final Presentation Cleanup (Pre-PCB Review Gate)
+
+- **Zero Collinear Wire Overlaps & Zero Body Crossings:** Fixed rotated 2-pin symbol endpoint orientation (`angle=270` vs `90`) on `F1`, `R1`, `R2`, `C10`, `R10`, `R23`, `R18`, `C26`, `R17`, `C22`/`R24`, `J5`, `J7`, and `R19` so every wire terminates strictly at its true pin endpoint (`0` collinear overlaps, `0` pin-to-pin body crossings, down from `11` overlaps in Rev 2.1).
+- **100% Netlist-Verified Parity:** Regenerated XML netlist and compared every numbered component pin against the preserved Rev. 2.2 baseline — `0` electrical diffs, preserving topology, values, footprints, `J4/J5` & `J6/J7` external VIPer22 module interfaces, `Q3/Q4` repeatable soft-start, and default-disabled `J3` RUN jumper.
+- **Horizontal Readable Text & Zero Visual Overlaps (Full-Resolution Verified):** Corrected rotated-symbol property angles (`angle + prop_ang = 0° mod 360°`) and text justification so all component references and values render horizontally with zero text-to-text, text-to-symbol, or text-to-wire overlaps (specifically resolved `R7`, `C14`, `TP1`/`TP2`/`TP10`/`TP14`, `U1`, `U2`, `R10`, `R18`, `R23`, `C26`, `U8`, `D4`, `D6`, `D11`, and `C10`). Segmented the red dashed isolation barrier line cleanly around `T1`, `C10`, and `U7`.
+- **Consistent Global Ground Symbols & Clean Library Sync:** Replaced remaining local `GND_PRI` net labels (`J4:2`, `J5:2`, `J6:2`) with uniform global IEC ground power symbols (`Custom_Magnetics:GND_PRI` 3-bar primary ground and `Custom_Magnetics:GND_SEC` open-triangle secondary ground); verified official `Reference_Voltage:TL431DBZ` (`1=K, 2=REF, 3=A`) and resolved `Regulator_Controller:UC3845_DIP8` property-block merge so KiCad 10 ERC reports **`0` Errors, `0` Warnings**.
+- **Awaiting Schematic Approval:** PCB placement reorganization and single-sided routing intentionally held until Rev. 2.2 schematic is approved.
+
+## Rev 2.1 (2026-12-31) — Schematic Connectivity Repair & External VIPer22 Module Interfaces
+
+- Repaired all confirmed connectivity faults (`COMP`/`GND_PRI` merge, `Q3` collector, `C14` same-net short, `U7` C/E short, `R17` disconnect, `C26` break).
+- Implemented TI UC2845 Fig. 7-12 soft-start (`SS` net) + `Q4` (`MMBT3904`) repeatable reset + default-disabled `J3` RUN jumper (`R11 = 4.7 kΩ` pull-up).
+- Removed integrated VIPer22 flyback and added two off-board `54 × 34 mm` external 15 V / 100 mA module interfaces (`J4/J5` general, `J6/J7` floating ref `PRI_HI`) plus optional `DNP` RC snubbers (`R24/C22`, `R25/C23`).
+
 ## Rev 2.0 (2026-12-30) — Single-Sided Manual-Etch Engineering Prototype Revision
 
 - **Backup Preserved:** Committed Rev 1.0 to git (`aae1c7a`) and copied full snapshot to `backups/rev1_0/`.
