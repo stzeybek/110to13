@@ -1,0 +1,55 @@
+(version 1)
+
+# =============================================================================
+# Custom DRC Rules — 110 VDC -> 13.8 VDC / 16 A Two-Switch Forward Converter
+# Single-Sided DIY Toner-Transfer / Acid-Etch Manufacturing + Isolation Rules
+# =============================================================================
+
+# 1. Primary-to-Secondary Isolation Barrier (>= 8.0 mm clearance across moat)
+(rule "Pri_to_Sec_Isolation_8mm"
+  (condition "(A.NetClass == 'Primary_HV' || A.NetClass == 'Primary_Switching' || A.NetClass == 'Primary_Aux' || A.NetClass == 'Primary_Control' || A.NetClass == 'Floating_Gate') && (B.NetClass == 'Secondary_Power' || B.NetClass == 'Secondary_Feedback')")
+  (constraint clearance (min 8.0mm))
+)
+
+# 2. High-Voltage Primary Bus to Low-Voltage Primary Control / Feedback (>= 1.5 mm)
+(rule "Pri_HV_to_LowV_Clearance"
+  (condition "(A.NetClass == 'Primary_HV' || A.NetClass == 'Primary_Switching') && (B.NetClass == 'Primary_Control' || B.NetClass == 'Primary_Aux')")
+  (constraint clearance (min 1.2mm))
+)
+
+# 3. Floating High-Side Domain (+15V_FLOAT / PRI_HI / HO_DRV) to Primary GND/Control (>= 1.5 mm)
+(rule "Floating_Domain_Clearance"
+  (condition "A.NetClass == 'Floating_Gate' && (B.NetClass == 'Primary_Control' || B.NetClass == 'Primary_Aux')")
+  (constraint clearance (min 1.5mm))
+)
+
+# 4. General DIY Acid-Etch Minimum Copper Clearance (>= 0.50 mm; preferred >= 0.80 mm)
+(rule "DIY_General_Clearance"
+  (constraint clearance (min 0.50mm))
+)
+
+# 5. DIY Minimum Copper-to-Board-Edge Clearance (>= 0.75 mm)
+(rule "DIY_Edge_Clearance"
+  (constraint edge_clearance (min 0.75mm))
+)
+
+# 6. DIY Jumper Via Minimums (F.Cu physical wire jumpers only)
+#    Drill >= 1.00 mm, Pad >= 2.20 mm, Annular Ring >= 0.60 mm
+(rule "DIY_Jumper_Via_Min"
+  (condition "A.Type == 'Via'")
+  (constraint hole_size (min 1.00mm))
+  (constraint via_diameter (min 2.20mm))
+  (constraint annular_width (min 0.60mm))
+)
+
+# 7. DIY Minimum Through-Hole Annular Ring (>= 0.50 mm)
+(rule "DIY_TH_Annular_Ring"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint annular_width (min 0.50mm))
+)
+
+# 8. Prohibit F.Cu Copper Zones (F.Cu is strictly for physical wire jumpers)
+(rule "No_FCu_Zones"
+  (condition "A.Type == 'Zone' && A.Layer == 'F.Cu'")
+  (constraint disallow zone)
+)

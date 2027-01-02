@@ -1,0 +1,61 @@
+(version 1)
+
+# =============================================================================
+# Custom DRC Rules — 110 VDC -> 13.8 VDC / 16 A Two-Switch Forward Converter
+# Single-Sided DIY Toner-Transfer / Acid-Etch Manufacturing + Isolation Rules
+#
+# Note: Baseline 0.50 mm minimum DIY copper clearance is enforced by Board Setup
+#       and netclass minimums (.kicad_pro). No unconditional 0.50 mm custom rule
+#       is used here so domain and 8.0 mm isolation rules can NEVER be overridden.
+# =============================================================================
+
+# 1. DIY Minimum Copper-to-Board-Edge Clearance (>= 0.75 mm)
+(rule "DIY_Edge_Clearance"
+  (constraint edge_clearance (min 0.75mm))
+  (severity error)
+)
+
+# 2. DIY Jumper Via Minimums (F.Cu physical wire jumpers only)
+#    Drill >= 1.00 mm, Pad >= 2.50 mm, Annular Ring >= 0.50 mm
+(rule "DIY_Jumper_Via_Min"
+  (constraint hole_size (min 1.00mm))
+  (constraint via_diameter (min 2.50mm))
+  (constraint annular_width (min 0.50mm))
+  (condition "A.Type == 'Via'")
+  (severity error)
+)
+
+# 3. DIY Minimum Through-Hole Annular Ring (>= 0.50 mm)
+(rule "DIY_TH_Annular_Ring"
+  (constraint annular_width (min 0.50mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (severity error)
+)
+
+# 4. Prohibit F.Cu Copper Zones (F.Cu is strictly for physical wire jumpers)
+(rule "No_FCu_Zones"
+  (constraint disallow zone)
+  (layer "F.Cu")
+  (severity error)
+)
+
+# 5. High-Voltage Primary Bus/Switching to Low-Voltage Primary Control / Aux / GND (>= 1.2 mm)
+(rule "Pri_HV_to_LowV_Clearance"
+  (constraint clearance (min 1.2mm))
+  (condition "(A.NetClass == 'Primary_HV' || A.NetClass == 'Primary_Switching') && (B.NetClass == 'Primary_Control' || B.NetClass == 'Primary_Aux' || B.NetClass == 'Primary_GND')")
+  (severity error)
+)
+
+# 6. Floating High-Side Domain (+15V_FLOAT / PRI_HI / HO_DRV) to Primary Low-V/GND (>= 1.5 mm)
+(rule "Floating_Domain_Clearance"
+  (constraint clearance (min 1.5mm))
+  (condition "A.NetClass == 'Floating_Gate' && (B.NetClass == 'Primary_Control' || B.NetClass == 'Primary_Aux' || B.NetClass == 'Primary_GND')")
+  (severity error)
+)
+
+# 7. Primary-to-Secondary Reinforced Isolation Barrier (>= 8.0 mm copper clearance)
+(rule "Pri_to_Sec_Isolation_8mm"
+  (constraint clearance (min 8.0mm))
+  (condition "(A.NetClass == 'Primary_HV' || A.NetClass == 'Primary_Switching' || A.NetClass == 'Primary_GND' || A.NetClass == 'Primary_Aux' || A.NetClass == 'Primary_Control' || A.NetClass == 'Floating_Gate') && (B.NetClass == 'Secondary_Power' || B.NetClass == 'Secondary_Feedback')")
+  (severity error)
+)

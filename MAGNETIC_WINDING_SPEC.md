@@ -45,3 +45,24 @@
   - **Procedure:** Wind `28 T`, insert initial `2.2 mm` shims across all 3 legs (total magnetic path gap `4.4 mm`), clamp core halves firmly, and measure $L$ on an LCR meter at `65–100 kHz`. Adjust shim thickness in `0.1 mm` steps until $L = \mathbf{45.0\,\mu\text{H} \pm 5\%}$.
   - **Saturation Verification:** Pulse-test with `25 A` peak current (`B_pk = 232 mT` vs `390 mT` @ 100 °C) and confirm linear $dI/dt$ ramp with zero saturation knee.
   - **Keep winding `2–3 mm` clear of the center-leg air gap** (add Nomex tape sleeve over center leg) to minimize fringing-flux eddy-current heating in inner turns!
+
+---
+
+## 3. Primary Current Transformer (`T2`) — `COSMO CF139T2513C`
+
+### 3.1 Core & Footprint
+- **Core:** COSMO Ferrites `CF139T2513C` (Toroid `25 × 15.05 × 13 mm` OD × ID × H, **ungapped**, material CF139).
+  - $A_L = 2750\,\text{nH/turn}^2$, $A_e = 63.4\,\text{mm}^2$.
+  - Reference: https://www.ozdisan.com/p/Ferrite-Cores-440/cosmo-cf139t2513c-632618
+- **PCB Footprint:** `Custom_Magnetics:CurrentTransformer_CF139T2513C_30x30mm` (`30 × 30 mm` reserved area; Primary Pins `1, 2`: `2.0 mm` drill / `4.4 mm` pad; Secondary Pins `3, 4`: `1.0 mm` drill / `2.4 mm` pad).
+
+### 3.2 Winding Specification (`1 : 50`, `6.875 mH`)
+- **Primary (`1 T`, Pins 1–2):** Single pass of thick insulated primary conductor (or `1.5–1.8 mm` solid Cu jumper wire) straight through the center window from `Q2` Source (Pin `1`, dot) to `GND_PRI` (Pin `2`).
+- **Secondary (`50 T`, Pins 3–4):** `50` evenly distributed turns of **`0.25–0.35 mm` Grade-2 enamelled Cu wire** around the toroid circumference (start = Pin `3` dot, finish = Pin `4` `GND_PRI`).
+- **Nominal Secondary Inductance:** $L_s = A_L \cdot N_s^2 = 2750\,\text{nH} \times 50^2 = \mathbf{6.875\,\text{mH}}$.
+- **Sensing & Reset Network:**
+  - Burden resistor `R5`: **`4.53 Ω, 0.5 W, 1%`** → nominal peak primary current limit $I_{\text{pk}} = \frac{1.00\,\text{V} \times 50}{4.53\,\Omega} = \mathbf{11.04\,\text{A}}$ (`0.10 W` worst-case dissipation).
+  - Reset resistor `R26`: **`4.7 kΩ`** across secondary (`V_reset ≈ 7.1 V` nominal; full reset in `< 1.5 µs` at `65 kHz`).
+  - Rectifier `D7`: `SS14` (`40 V, 1 A` Schottky); Reset Zener clamp: `D8` (`BZT52C15`, `15 V`) + `D9` (`1N4148W` blocking diode); RC filter: `R10 = 470 Ω`, `C16 = 220 pF` C0G.
+  - Peak flux swing at `65 kHz`, `D = 0.45`: $\Delta B \approx 3.3\,\text{mT}$ (`< 1%` of $B_{\text{sat}}$, zero saturation risk).
+

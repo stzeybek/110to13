@@ -1,0 +1,13 @@
+(footprint "TermBlock_MKDS5_2P_P9.52mm_32A"
+  (version 20241229)
+  (generator "kicad-forward-gen")
+  (layer "F.Cu")
+  (descr "Phoenix Contact MKDS 5/2-9.52 (1714971) 32A 400V 2-pos screw terminal block, 9.52mm pitch")
+  (attr through_hole)
+  (fp_text reference "J2" (at 4.76 -8.0) (layer "F.SilkS") (effects (font (size 1.0 1.0) (thickness 0.15))))
+  (fp_text value "32A_OUT" (at 4.76 8.5) (layer "F.SilkS") (effects (font (size 1.0 1.0) (thickness 0.15))))
+  (fp_rect (start -4.76 -6.25) (end 14.28 6.25) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_rect (start -5.26 -6.75) (end 14.78 6.75) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+  (pad "1" thru_hole rect (at 0 0) (size 4.4 4.4) (drill 2.0) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at 9.52 0) (size 4.4 4.4) (drill 2.0) (layers "*.Cu" "*.Mask"))
+)

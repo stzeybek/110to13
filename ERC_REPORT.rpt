@@ -1,9 +1,12 @@
-ERC report (2026-12-31T17:07:26, Encoding UTF8)
+ERC report (2027-01-02T17:42:34, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
+[lib_symbol_mismatch]: Symbol 'T_CF139EE4220_24_12' doesn't match copy in library 'Custom_Magnetics'
+    ; warning
+    @(368.30 mm, 88.90 mm): Symbol T1 [T_CF139EE4220_24_12]
 
- ** ERC messages: 0  Errors 0  Warnings 0
+ ** ERC messages: 1  Errors 0  Warnings 1
 
  ** Ignored checks:
     - Global label only appears once in the schematic

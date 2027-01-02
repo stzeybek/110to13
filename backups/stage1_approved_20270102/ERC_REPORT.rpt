@@ -1,0 +1,18 @@
+ERC report (2027-01-02T13:19:57, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'T_CF139EE4220_24_12' doesn't match copy in library 'Custom_Magnetics'
+    ; warning
+    @(368.30 mm, 88.90 mm): Symbol T1 [T_CF139EE4220_24_12]
+[lib_symbol_mismatch]: Symbol 'PC817' doesn't match copy in library 'Isolator'
+    ; warning
+    @(368.30 mm, 241.30 mm): Symbol U7 [PC817]
+
+ ** ERC messages: 2  Errors 0  Warnings 2
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

@@ -1,55 +1,72 @@
-Ref,Qty,Value,Mount,Manufacturer,MPN,Footprint,Key_Ratings,Notes
-"C1, C2",2,220uF_250V,THT (Top),Nichicon,LGU2E221MELA,Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn,"220uF, 250V, 105C, Snap-In D22","Primary bulk bank; paired w/ C3/C4 MKP for 3.95Arms ripple"
-"C3, C4",2,2.2uF_250V_MKP,THT (Top),WIMA,MKP4F042206B00KSSD,Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4,"2.2uF, 250VDC, MKP film, P22.5mm","Primary HF bus bypass right beside Q1/Q2"
-"C5, C6, C7",3,1000uF_35V,THT (Top),Panasonic,EEU-FR1V102,Capacitor_THT:CP_Radial_D12.5mm_P5.00mm,"1000uF, 35V, 18mOhm, 2.6Arms, 105C","Output filter bank (~26mVpp ripple, 7.8Arms combined)"
-C8,1,10uF_50V_X7R,SMD (B.Cu),Murata,GRM31CR71H106KA12L,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,"10uF, 50V, X7R, 1206","Secondary HF ceramic bypass"
-"C9, C11, C12, C18, C21, C26",6,100nF_50V_X7R,SMD (B.Cu),Murata,GRM319R71H104KA01D,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,"100nF, 50V, X7R, 1206","IC decoupling & TL431 Type-II comp (C26)"
-C10,1,2.2nF_Y1_250VAC,THT (Top),Murata,DE1E3KX222MA4BP01F,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P10.00mm,"2.2nF, Class Y1, 250-400VAC, P10mm","Safety Y1 EMI cap bridging 8mm isolation moat"
-C13,1,2.2nF_50V_C0G,SMD (B.Cu),Murata,GRM3195C1H222JA01D,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,"2.2nF, 50V, C0G/NP0, 1206","UC2845 timing cap (f_sw=64.7kHz w/ R7=6.04k); MUST be C0G"
-C14,1,4.7nF_50V_C0G,SMD (B.Cu),Murata,GRM3195C1H472JA01D,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,"4.7nF, 50V, C0G/NP0, 1206","COMP HF pole (13.5kHz)"
-C15,1,4.7uF_25V,THT (Top),Panasonic,EEU-FR1E4R7,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,"4.7uF, 25V, 105C, D5mm","Soft-start ramp cap (~35ms)"
-C16,1,220pF_50V_C0G,SMD (B.Cu),Murata,GRM3195C1H221JA01D,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,"220pF, 50V, C0G/NP0, 1206","ISENSE RC filter cap (103ns w/ R10=470R)"
-"C17, C20, C27, C29",4,10uF_35V,THT (Top),Panasonic,EEU-FR1V100,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,"10uF, 35V, 105C, D5mm","IR2113 VCC/VB & L7815 output decoupling"
-C22,1,10uF_250V,THT (Top),Panasonic,EEU-EE2E100,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,"10uF, 250V, 105C, D10mm","VIPer22A auxiliary input filter cap"
-C23,1,2.2nF_400V,THT (Top),WIMA,MKP4G012202B00KSSD,Capacitor_THT:C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4,"2.2nF, 400VDC, MKP film, P7.5mm","VIPer22A T2 primary RCD clamp cap"
-C24,1,22uF_35V,THT (Top),Panasonic,EEU-FR1V220,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,"22uF, 35V, 105C, D5mm","VIPer22A VDD holdup cap"
-"C25, C28",2,100uF_35V,THT (Top),Panasonic,EEU-FR1V101,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,"100uF, 35V, Low-ESR, 105C, D8mm","Raw 18.5V aux output filters (Pri-ref & Float-ref)"
-D1,1,1.5KE160A_TVS,THT (Top),Littelfuse,1.5KE160A,Diode_THT:D_DO-201AD_P15.24mm_Horizontal,"Vrwm=136V, Vbr=152-168V, Vc=219V@6.9A, DO-201AD","Tightest clamp for 200V IRFP250N (1=K, 2=A); upgrade to 1.5KE180A w/ IRFP4332!"
-"D2, D3",2,STTH5R06D,THT (Horiz),STMicroelectronics,STTH5R06D,Package_TO_SOT_THT:TO-220-2_Horizontal_TabDown,"600V, 5A, trr=25ns, TO-220AC (1=K/Tab, 2=A)","Primary core-reset & leakage recovery diodes (verified pinout: 1=K, 2=A)"
-D4,1,MBR60200PT,THT (Horiz),PANJIT,MBR60200PT_T0_00001,Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown,"200V, 60A (2x30A), TO-247AD (1=A1, 2=K/Tab, 3=A2)","Secondary rectifier (~12-14W); horizontal heatsink <=3.5C/W + isolate live tab!"
-D6,1,1N4148W,SMD (B.Cu),Vishay,1N4148W-E3-08,Diode_SMD:D_SOD-123,"100V, 200mA, SOD-123 (1=K, 2=A)","Soft-start reset discharge diode"
-"D7, D8, D9",3,UF4007,THT (Top),Vishay,UF4007-E3/54,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,"1000V, 1A, trr=75ns, DO-41 (1=K, 2=A)","VIPer22A RCD clamp (D7) & aux rectifiers (D8, D9)"
-D10,1,1N4746A_18V,THT (Top),onsemi,1N4746ATR,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,"18V, 1W Zener, DO-41 (1=K, 2=A)","VIPer22A primary-side V_RAW_PRI (~18.6V) feedback Zener"
-D11,1,LED_GRN_13V8,THT (Top),Kingbright,WP7113GD,LED_THT:LED_D5.0mm,"5mm Green LED (1=K, 2=A)","Secondary +13.8V output power indicator"
-F1,1,6.3A_250VDC_CER,THT (Top),"Littelfuse / Schurter","047706.3MXP + 0031.8201",Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open,"6.3A, 400VDC ceramic, 5x20mm","MUST use DC-rated ceramic fuse (NEVER 32VDC glass fuse!)"
-J1,1,110VDC_IN,THT (Top),Phoenix Contact,1711026,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,"MKDS 3/2-5.08, 24A, 400V","110 VDC primary input terminal block"
-J2,1,13.8V_16A_OUT,THT (Top),Phoenix Contact,1714971,Custom_Magnetics:TermBlock_MKDS5_2P_P9.52mm_32A,"MKDS 5/2-9.52, 32A, 400V","13.8 V / 16 A secondary output terminal block"
-"J3, J4",2,"MAN_DISABLE / AUX_15V_TEST",THT (Top),Generic,PinHeader_1x02_P2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"2-pin 2.54mm header + shunt jumper","J3=Manual IR2113 SD disable; J4=Isolates +15V_PRI for independent aux bench test"
-L1,1,ETD44_45uH_28T,THT (Top),TDK / Custom,B66365G0000X187 + Bobbin,Custom_Magnetics:Inductor_ETD44_4P_Heavy,"45uH @ 16A DC, 28T 3x1.2mm, measured gap ~4.5mm","PROVISIONAL until gap trimmed by LCR measurement"
-"Q1, Q2",2,IRFP250N,THT (Horiz),Infineon,IRFP250NPbF,Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown,"200V, 30A, 75mOhm max, TO-247AC (1=G, 2=D/Tab, 3=S)","Compatible alt: IRFP4332PbF (250V/33mOhm); isolate live drain tabs on heatsink!"
-Q3,1,MMBT3906,SMD (B.Cu),onsemi,MMBT3906LT1G,Package_TO_SOT_SMD:SOT-23,"40V, 200mA PNP, SOT-23 (1=B, 2=E, 3=C)","UC2845 soft-start ramp transistor"
-"R1, R2",2,10R_1W,THT (Top),Yageo,MFR-50FBF52-10R,Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal,"10 Ohm, 0.5-1W, 1%, metal film","MOSFET gate resistors (THT bridges B.Cu tracks)"
-"R3, R4, R9, R11",4,10k,SMD (B.Cu),Yageo,RC1206FR-0710KL,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"10k, 0.25W, 1%, 1206","Q1/Q2 G-S pulldowns, soft-start R9, IR2113 SD pulldown R11"
-R5,1,91mR_5W_NI,THT (Top),Vishay,LVR05R0910FE70,Resistor_THT:R_Axial_Power_L25.0mm_W6.4mm_P30.48mm,"91 mOhm, 5W, 1%, NON-INDUCTIVE","Primary current-sense shunt (Kelvin tap at Pin 1)"
-R6,1,470R_1W,THT (Top),Vishay,PR01000104700JR500,Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal,"470 Ohm, 1W, metal film (0.40W @ 13.8V)","Secondary minimum preload"
-R7,1,6.04k_1%,SMD (B.Cu),Yageo,RC1206FR-076K04L,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"6.04k, 0.25W, 1%, 1206","UC2845 RT (64.7kHz w/ C13=2.2nF C0G)"
-R8,1,3.3k,SMD (B.Cu),Yageo,RC1206FR-073K3L,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"3.3k, 0.25W, 1%, 1206","COMP pull-up to VREF"
-R10,1,470R,SMD (B.Cu),Yageo,RC1206FR-07470RL,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"470 Ohm, 0.25W, 1%, 1206","ISENSE RC filter resistor beside U1:3"
-R12,1,10R_1W_FUS,THT (Top),Vishay,NFR2500001009JR500,Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal,"10 Ohm, 0.5-1W, fusible flameproof","VIPer22A input surge/fusible resistor"
-R13,1,47k_1W,THT (Top),Vishay,PR01000104702JR500,Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal,"47k, 1W, metal film","VIPer22A T2 primary RCD clamp resistor"
-R14,1,10R,SMD (B.Cu),Yageo,RC1206FR-0710RL,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"10 Ohm, 0.25W, 1%, 1206","VIPer22A VDD damping resistor"
-"R15, R17",2,1k,SMD (B.Cu),Yageo,RC1206FR-071KL,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1k, 0.25W, 1%, 1206","R15=VIPer22A FB limit; R17=TL431 min bias"
-R16,1,1k,THT (Top),Yageo,MFR-25FBF52-1K,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,"1k, 0.25W, 1%, metal film","Optocoupler LED series resistor (THT bridges B.Cu)"
-R18,1,4.7k,SMD (B.Cu),Yageo,RC1206FR-074K7L,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"4.7k, 0.25W, 1%, 1206","Type-II comp zero resistor (339Hz w/ C26=100nF)"
-R19,1,4.53k_1%,SMD (B.Cu),Yageo,RC1206FR-074K53L,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"4.53k, 0.25W, 1%, 1206","Feedback upper divider (13.80V w/ R20=1.00k)"
-R20,1,1.00k_1%,SMD (B.Cu),Yageo,RC1206FR-071KL,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1.00k, 0.25W, 1%, 1206","Feedback lower divider"
-R21,1,2.2k,SMD (B.Cu),Yageo,RC1206FR-072K2L,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"2.2k, 0.25W, 1%, 1206","Green LED current limit"
-T1,1,CF139EE4220_24T_12T,THT (Top),COSMO / Custom,CF139EE4220 + Bobbin,Custom_Magnetics:Transformer_CF139EE4220_6P_Heavy,"Ungapped EE42/20 CF139, 24T:12T, Lm=3.28mH","PROVISIONAL until wound & Hi-Pot/Llk verified"
-T2,1,CS234090_100_36_36,THT (Top),Custom,CS234090U6378-00,Custom_Magnetics:Transformer_CS234090_Aux_6P,"100T:36T:36T, Lp~760uH, 0.25mm Pri / 0.35mm Sec","PROVISIONAL: user to finalize winding & inductance"
-"TP1..TP10",10,TP_VREF..TP_GND_S,THT (Top),Keystone,5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,"1.2mm drill, 2.5mm pad","Full bench diagnostic coverage incl. +15V_PRI & +15V_FLOAT"
-U1,1,UC2845N,THT (Top),Texas Instruments,UC2845N,Package_DIP:DIP-8_W7.62mm,"Peak current-mode PWM, 50% max D, DIP-8","Install in machined DIP-8 socket"
-U2,1,IR2113PBF,THT (Top),Infineon,IR2113PBF,Package_DIP:DIP-14_W7.62mm,"600V, 2A High/Low driver, DIP-14","HIN+LIN tied for simultaneous switching; install in DIP-14 socket"
-U4,1,VIPer22A,THT (Top),STMicroelectronics,VIPER22ADIP-E,Package_DIP:DIP-8_W7.62mm,"730V, 60kHz offline flyback IC, DIP-8","Dual-output ~3W auxiliary supply; install in DIP-8 socket"
-"U5, U6",2,L7815CV,THT (Top),STMicroelectronics,L7815CV,Package_TO_SOT_THT:TO-220-3_Vertical,"15V, 1.5A linear regulator, TO-220 (1=IN, 2=GND, 3=OUT)","U5=+15V_PRI (0.18W); U6=+15V_FLOAT ref PRI_HI (0.05W)"
-U7,1,VO617A-3,THT (Top),Vishay,VO617A-3,Package_DIP:DIP-4_W7.62mm,"5.3kVrms optocoupler, CTR 100-200%, DIP-4","Bridges 8mm isolation moat (1=A,2=K SEC; 3=E,4=C PRI)"
-U8,1,TL431DBZ,SMD (B.Cu),Texas Instruments,TL431IDBZR,Package_TO_SOT_SMD:SOT-23,"2.495V +/-1% shunt ref, SOT-23 (1=K, 2=REF, 3=A)","Verified SOT-23 pinout; mounted on B.Cu"
+Ref,Qty,Value,Mount,MPN,Footprint,Key_Ratings_Notes,DNP
+"C1, C2",2,220uF,THT (Top),Nichicon LGU2E221MELA,Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn,250V 105C Snap-In,
+"C3, C4",2,2.2uF,THT (Top),WIMA MKP4F042206B,Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4,250V MKP Film,
+"C5, C6, C7",3,1000uF,THT (Top),Panasonic EEU-FR1V102,Capacitor_THT:CP_Radial_D12.5mm_P5.00mm,35V Low-ESR 18mR,
+C8,1,10uF,SMD (B.Cu),Murata GRM31CR71H106K,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,50V X7R 1206,
+"C9, C11, C12, C18, C21",5,100nF,SMD (B.Cu),Murata GRM319R71H104K,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,50V X7R 1206,
+C10,1,2.2nF_Y1,THT (Top),Murata DE1E3KX222M,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P10.00mm,2.2nF Class Y1 250VAC,
+C13,1,2.2nF,SMD (B.Cu),Murata GRM3195C1H222J,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,50V C0G 1206,
+C14,1,4.7nF,SMD (B.Cu),Murata GRM3195C1H472J,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,50V C0G 1206,
+C15,1,4.7uF,THT (Top),Panasonic EEU-FR1E4R7,Capacitor_THT:CP_Radial_D5.0mm_P2.50mm,25V 105C (2.5mm lead spacing),
+C16,1,220pF,SMD (B.Cu),Murata GRM3195C1H221J,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,50V C0G 1206,
+"C17, C20",2,22uF,THT (Top),Panasonic EEU-FR1V220,Capacitor_THT:CP_Radial_D5.0mm_P2.50mm,35V 105C (2.5mm lead spacing),
+C22,1,DNP,THT (Top),,Capacitor_THT:C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4,Optional Pri RC Snubber,DNP
+C23,1,DNP,THT (Top),,Capacitor_THT:C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4,Optional Sec RC Snubber,DNP
+C26,1,100nF,SMD (B.Cu),Murata GRM319R71H104K,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,50V X7R 1206 Comp,
+D1,1,1.5KE160A,THT (Top),Littelfuse 1.5KE160A,Diode_THT:D_DO-201AD_P15.24mm_Horizontal,Vrwm=136V Vc=219V TVS,
+"D2, D3",2,STTH5R06D,THT (Horiz TabDown),STMicro STTH5R06D,Package_TO_SOT_THT:TO-220-2_Horizontal_TabDown,600V 5A 25ns,
+D4,1,MBR60200PT,THT (Horiz TabDown),PANJIT MBR60200PT_T0_00001,Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown,200V 60A (2x30A) Schottky,
+D6,1,1N4148W,SMD (B.Cu),Vishay 1N4148W,Diode_SMD:D_SOD-123,SOD-123 100V,
+D7,1,1N5819,THT,Vishay/ON 1N5819,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,40V 1A Schottky CT Rectifier DO-41 (THT),
+D8,1,BZT52C15,SMD (B.Cu),Diodes Inc BZT52C15-7-F,Diode_SMD:D_SOD-123,15V 0.5W CT Reset Clamp Zener SOD-123,
+D9,1,1N4148W,SMD (B.Cu),Vishay 1N4148W-E3-08,Diode_SMD:D_SOD-123,CT Reset Clamp Blocking Diode SOD-123,
+D11,1,GRN_LED,THT (Top),Kingbright WP7113GD,LED_THT:LED_D5.0mm,5mm Green +13.8V,
+F1,1,6.3A,THT (Top),Littelfuse 047706.3MXP,Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open,6.3A 250VDC Ceramic,
+J1,1,110VDC_IN,THT (Top),Phoenix 1711026,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,24A 400V,
+J2,1,13.8V_OUT,THT (Top),Phoenix 1714971,Custom_Magnetics:TermBlock_MKDS5_2P_P9.52mm_32A,32A 400V MKDS 5/2,
+J3,1,RUN,THT (Top),PinHeader 1x2,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"Open=Disabled, Closed=Run",
+L1,1,45uH,THT (Top),TDK ETD44 Gapped,Custom_Magnetics:Inductor_ETD44_4P_Heavy,ETD44 28T 3x1.2mm 45uH,
+PS1,1,VIPer22A_THP3_15V,THT (Top),VIPer22A_THP3_15V_MOD,acid-etch:VIPer22A_THP3_Repair_Module_37x23mm,110VDC->15VDC Isolated 37x23mm (Ref GND_PRI),
+PS2,1,VIPer22A_THP3_15V,THT (Top),VIPer22A_THP3_15V_MOD,acid-etch:VIPer22A_THP3_Repair_Module_37x23mm,110VDC->15VDC Floating 37x23mm (Ref PRI_HI),
+"Q1, Q2",2,IRFP250N,THT (Horiz TabDown),Infineon IRFP250NPbF,Package_TO_SOT_THT:TO-247-3_Horizontal_TabDown,200V 30A 75mR (IRFP4332 alt),
+Q3,1,MMBT3906,SMD (B.Cu),onsemi MMBT3906LT1G,Package_TO_SOT_SMD:SOT-23,PNP SOT-23,
+Q4,1,MMBT3904,SMD (B.Cu),onsemi MMBT3904LT1G,Package_TO_SOT_SMD:SOT-23,NPN SOT-23,
+"R1, R2",2,10R,THT (Top),Yageo MFR-50 10R,Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal,1W 1% Metal Film,
+"R3, R4, R9",3,10k,SMD (B.Cu),Yageo RC1206 10k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206 1%,
+R5,1,4.53R_0.5W,THT (Top),Vishay MBB02070C4538FCT00,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,4.53 Ohm 0.5W 1% CT Burden (Ipk=11.04A),
+R6,1,470R,THT (Top),Vishay PR01 470R,Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal,1W Preload,
+R7,1,6.04k,SMD (B.Cu),Yageo RC1206 6.04k 1%,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1% 1206 (f_sw=64.7kHz),
+R8,1,3.3k,SMD (B.Cu),Yageo RC1206 3.3k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206 1%,
+R10,1,470R,SMD (B.Cu),Yageo RC1206 470R,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206 1%,
+R11,1,4.7k,SMD (B.Cu),Yageo RC1206 4.7k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206 1%,
+R16,1,1k,THT (Top),Yageo MFR-25 1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,0.25W 1%,
+R17,1,1k,SMD (B.Cu),Yageo RC1206 1k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206 1% (TL431 bias),
+R18,1,4.7k,SMD (B.Cu),Yageo RC1206 4.7k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206 1% Type-II Comp,
+R19,1,4.53k,SMD (B.Cu),Yageo RC1206 4.53k 1%,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1% 1206 (Vout=13.80V),
+R20,1,1.00k,SMD (B.Cu),Yageo RC1206 1.00k 1%,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1% 1206,
+R21,1,2.2k,SMD (B.Cu),Yageo RC1206 2.2k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206 1%,
+R22,1,220R,SMD (B.Cu),Yageo RC1206 220R,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206 1%,
+R23,1,22k,SMD (B.Cu),Yageo RC1206 22k,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206 1%,
+R24,1,DNP,THT (Top),,Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal,Optional Pri RC Snubber,DNP
+R25,1,DNP,THT (Top),,Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal,Optional Sec RC Snubber,DNP
+R26,1,4.7k,SMD (B.Cu),Yageo RC1206FR-074K7L,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,CT Reset Resistor 4.7k 1206 1%,
+T1,1,CF139EE4220,THT (Top),COSMO CF139EE4220,Custom_Magnetics:Transformer_CF139EE4220_6P_Heavy,24T:12T Ungapped Lm=3.28mH,
+T2,1,CF139T2513C_1_50,THT (Top),COSMO CF139T2513C,Custom_Magnetics:CurrentTransformer_CF139T2513C_30x30mm,1T:50T Ls=6.875mH AL=2750nH/t2 Ipk=11.04A,
+TP1,1,VREF,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP2,1,RT_CT,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP3,1,COMP,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP4,1,ISENSE,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP5,1,PWM,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP6,1,15V_PRI,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP7,1,GND_PRI,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP8,1,13V8,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP9,1,FB_REF,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP10,1,GND_SEC,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP11,1,15V_FLT,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP12,1,PRI_HI,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP13,1,SS,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+TP14,1,SD,THT (Top),Keystone 5000,TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm,,
+U1,1,UC2845N,THT (Top),TI UC2845N,Package_DIP:DIP-8_W7.62mm,DIP-8 65kHz CMC,
+U2,1,IR2113PBF,THT (Top),Infineon IR2113PBF,Package_DIP:DIP-14_W7.62mm,DIP-14 600V 2A,
+U7,1,PC817B,THT (Top),Sharp PC817B,Package_DIP:DIP-4_W7.62mm,DIP-4 7.62mm 5kVrms CTR 130-260% (5.80mm Pri-Sec Cu clearance >= 5mm provisional),
+U8,1,TL431DBZ,SMD (B.Cu),TI TL431IDBZR,Package_TO_SOT_SMD:SOT-23,2.495V 1% SOT-23,

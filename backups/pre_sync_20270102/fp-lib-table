@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Custom_Magnetics")(type "KiCad")(uri "${KIPRJMOD}/Custom_Magnetics.pretty")(options "")(descr "Custom magnetics & power footprints for 110V->13.8V 16A Forward Converter"))
+)

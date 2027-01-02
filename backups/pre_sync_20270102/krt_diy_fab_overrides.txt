@@ -1,0 +1,31 @@
+# =============================================================================
+# KiCadRoutingTools Fab-Floor Overrides — Single-Sided DIY Toner-Transfer / Acid-Etch
+# Project: forward_110v_13v8_16a (110 VDC -> 13.8 VDC / 16 A Two-Switch Forward)
+#
+# Usage (after placement approval):
+#   "C:\Program Files\KiCad\10.0\bin\python.exe" ^
+#     "%USERPROFILE%\Documents\KiCad\10.0\3rdparty\plugins\KiCadRoutingTools\py_router\route.py" ^
+#     forward_110v_13v8_16a.kicad_pcb ^
+#     --fab-overrides krt_diy_fab_overrides.txt ^
+#     --escalation off ^
+#     --track-width 1.00 ^
+#     --clearance 0.80 ^
+#     --via-size 2.20 ^
+#     --via-drill 1.00 ^
+#     --via-cost 120 ^
+#     --layers B.Cu F.Cu
+#
+# NOTE: B.Cu is the only physically etched copper layer. F.Cu represents physical
+#       insulated wire jumpers only; high --via-cost minimizes jumper count.
+#       Power nets (+VIN_BUS, PRI_HI, PRI_LO, SEC_AC, SW_SEC, +13V8_OUT, GND_PRI,
+#       GND_SEC) are routed with wider power tracks / B.Cu zones per netclass.
+# =============================================================================
+
+via_diameter     = 2.20    # min jumper via outer pad diameter (mm)
+via_drill        = 1.00    # min jumper via finished drill diameter (mm)
+annular          = 0.60    # min jumper via annular ring (mm)
+clearance        = 0.50    # absolute min DIY copper clearance (mm); target 0.80 mm
+track_width      = 0.80    # absolute min DIY signal track width (mm); target 1.00 mm
+hole_to_hole     = 0.80    # min via drill-to-drill spacing (mm)
+pad_hole_to_hole = 0.80    # min pad drill-to-drill spacing (mm)
+board_edge       = 0.75    # min copper-to-board-edge clearance (mm)

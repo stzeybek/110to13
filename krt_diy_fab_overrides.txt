@@ -1,0 +1,18 @@
+# =============================================================================
+# KiCadRoutingTools Fab-Floor Overrides — Single-Sided DIY Toner-Transfer / Acid-Etch
+# Project: forward_110v_13v8_16a (110 VDC -> 13.8 VDC / 16 A Two-Switch Forward)
+#
+# NOTE: B.Cu is the only physically etched copper layer. F.Cu represents physical
+#       insulated wire jumpers only. Never run unrestricted whole-board autorouting;
+#       pre-route and lock critical power paths first, then route remaining signal
+#       groups selectively with --keep-input-copper --escalation off.
+# =============================================================================
+
+via_diameter     = 2.50    # min jumper via outer pad diameter (mm)
+via_drill        = 1.00    # min jumper via finished drill diameter (mm)
+annular          = 0.75    # jumper via annular ring (mm; min required >= 0.50 mm)
+clearance        = 0.50    # absolute min DIY copper clearance (mm); target 0.80 mm
+track_width      = 0.80    # absolute min DIY signal track width (mm); target 1.00 mm
+hole_to_hole     = 0.80    # min via drill-to-drill spacing (mm)
+pad_hole_to_hole = 0.80    # min pad drill-to-drill spacing (mm)
+board_edge       = 0.75    # min copper-to-board-edge clearance (mm)
